@@ -1,0 +1,58 @@
+/* Full-page container with background image */
+.app-container {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-image: url("./components/cs1.jpg");
+  background-size: cover;       /* fill the entire container */
+  background-position: center;  /* center the image */
+  background-repeat: no-repeat;
+  background-attachment: fixed; /* stays fixed when scrolling */
+}
+
+/* Semi-transparent overlay for table */
+.overlay {
+  background-color: rgba(0, 0, 0, 0.6); /* keep table readable */
+  padding: 20px 30px;
+  border-radius: 12px;
+  max-width: 90%;
+  width: 1000px;
+  overflow-x: auto;
+}
+
+/* Header styling */
+.app-header {
+  font-size: 2rem;
+  color: #fff;
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+/* Table styling */
+.dashboard-table {
+  width: 100%;
+  border-collapse: collapse;
+  color: #fff;
+}
+
+.dashboard-table th,
+.dashboard-table td {
+  padding: 10px 12px;
+  text-align: left;
+  border-bottom: 1px solid #ccc;
+}
+
+.dashboard-table th {
+  background-color: rgba(255, 255, 255, 0.1);
+  font-weight: bold;
+}
+
+.dashboard-table tr.flagged {
+  background-color: rgba(255, 0, 0, 0.3);
+}
+
+.dashboard-table tr:hover {
+  background-color: rgba(255, 255, 255, 0.1);
+}
