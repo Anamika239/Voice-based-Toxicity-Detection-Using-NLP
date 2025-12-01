@@ -1,0 +1,8651 @@
+[
+  {
+    "time": "17-11-2025 20:03:31",
+    "text": "i don't know",
+    "flagged": 0,
+    "severity": "None",
+    "toxicity_score": 0.001
+  },
+  {
+    "time": "17-11-2025 20:03:34",
+    "text": "it all",
+    "flagged": 0,
+    "severity": "None",
+    "toxicity_score": 0.002
+  },
+  {
+    "time": "17-11-2025 20:03:41",
+    "text": "yes so the needed",
+    "flagged": 0,
+    "severity": "None",
+    "toxicity_score": 0.001
+  },
+  {
+    "time": "17-11-2025 20:03:45",
+    "text": "to be it",
+    "flagged": 0,
+    "severity": "None",
+    "toxicity_score": 0.003
+  },
+  {
+    "time": "17-11-2025 20:03:52",
+    "text": "idiot",
+    "flagged": 1,
+    "severity": "High",
+    "toxicity_score": 0.985
+  },
+  {
+    "time": "17-11-2025 20:04:03",
+    "text": "do they did something",
+    "flagged": 0,
+    "severity": "None",
+    "toxicity_score": 0.002
+  },
+  {
+    "time": "17-11-2025 20:04:08",
+    "text": "this is within something is going on",
+    "flagged": 0,
+    "severity": "None",
+    "toxicity_score": 0.001
+  },
+  {
+    "time": "17-11-2025 20:04:15",
+    "text": "kill it",
+    "flagged": 1,
+    "severity": "Medium",
+    "toxicity_score": 0.597
+  },
+  {
+    "time": "17-11-2025 20:04:25",
+    "text": "fuck you bitch",
+    "flagged": 1,
+    "severity": "High",
+    "toxicity_score": 0.998
+  },
+  {
+    "time": "17-11-2025 20:04:32",
+    "text": "okay",
+    "flagged": 0,
+    "severity": "None",
+    "toxicity_score": 0.001
+  },
+  {
+    "time": "17-11-2025 20:04:35",
+    "text": "oh dude",
+    "flagged": 0,
+    "severity": "None",
+    "toxicity_score": 0.002
+  },
+  {
+    "time": "17-11-2025 20:04:38",
+    "text": "oh",
+    "flagged": 0,
+    "severity": "None",
+    "toxicity_score": 0.003
+  },
+  {
+    "time": "17-11-2025 20:04:43",
+    "text": "filled with back good distance",
+    "flagged": 0,
+    "severity": "None",
+    "toxicity_score": 0.001
+  },
+  {
+    "time": "17-11-2025 20:05:03",
+    "text": "see my friend then became they stood went back in this working perfectly know have distance have a is call",
+    "flagged": 0,
+    "severity": "None",
+    "toxicity_score": 0.002
+  },
+  {
+    "time": "17-11-2025 20:05:06",
+    "text": "can you",
+    "flagged": 0,
+    "severity": "None",
+    "toxicity_score": 0.002
+  },
+  {
+    "time": "17-11-2025 20:10:14",
+    "text": "bombing you know you're not sleeping but i want you they will",
+    "flagged": 1,
+    "severity": "High",
+    "toxicity_score": 0.912,
+    "entities": [],
+    "dependencies": [
+      {
+        "text": "bombing",
+        "dep": "advcl",
+        "head": "sleeping"
+      },
+      {
+        "text": "you",
+        "dep": "nsubj",
+        "head": "know"
+      },
+      {
+        "text": "know",
+        "dep": "parataxis",
+        "head": "sleeping"
+      },
+      {
+        "text": "you",
+        "dep": "nsubj",
+        "head": "sleeping"
+      },
+      {
+        "text": "'re",
+        "dep": "aux",
+        "head": "sleeping"
+      },
+      {
+        "text": "not",
+        "dep": "neg",
+        "head": "sleeping"
+      },
+      {
+        "text": "sleeping",
+        "dep": "ROOT",
+        "head": "sleeping"
+      },
+      {
+        "text": "but",
+        "dep": "cc",
+        "head": "want"
+      },
+      {
+        "text": "i",
+        "dep": "nsubj",
+        "head": "want"
+      },
+      {
+        "text": "want",
+        "dep": "ROOT",
+        "head": "want"
+      },
+      {
+        "text": "you",
+        "dep": "dobj",
+        "head": "want"
+      },
+      {
+        "text": "they",
+        "dep": "nsubj",
+        "head": "will"
+      },
+      {
+        "text": "will",
+        "dep": "ROOT",
+        "head": "will"
+      }
+    ]
+  },
+  {
+    "time": "17-11-2025 20:10:20",
+    "text": "she",
+    "flagged": 0,
+    "severity": "None",
+    "toxicity_score": 0.01,
+    "entities": [],
+    "dependencies": [
+      {
+        "text": "she",
+        "dep": "ROOT",
+        "head": "she"
+      }
+    ]
+  },
+  {
+    "time": "17-11-2025 20:10:31",
+    "text": "fuck you bitch",
+    "flagged": 1,
+    "severity": "High",
+    "toxicity_score": 0.998,
+    "entities": [],
+    "dependencies": [
+      {
+        "text": "fuck",
+        "dep": "npadvmod",
+        "head": "bitch"
+      },
+      {
+        "text": "you",
+        "dep": "nsubj",
+        "head": "bitch"
+      },
+      {
+        "text": "bitch",
+        "dep": "ROOT",
+        "head": "bitch"
+      }
+    ]
+  },
+  {
+    "time": "17-11-2025 20:10:37",
+    "text": "fuck you have it",
+    "flagged": 1,
+    "severity": "High",
+    "toxicity_score": 0.996,
+    "entities": [],
+    "dependencies": [
+      {
+        "text": "fuck",
+        "dep": "npadvmod",
+        "head": "have"
+      },
+      {
+        "text": "you",
+        "dep": "nsubj",
+        "head": "have"
+      },
+      {
+        "text": "have",
+        "dep": "ROOT",
+        "head": "have"
+      },
+      {
+        "text": "it",
+        "dep": "dobj",
+        "head": "have"
+      }
+    ]
+  },
+  {
+    "time": "17-11-2025 20:10:43",
+    "text": "have a monopoly on testing this",
+    "flagged": 0,
+    "severity": "None",
+    "toxicity_score": 0.026,
+    "entities": [],
+    "dependencies": [
+      {
+        "text": "have",
+        "dep": "ROOT",
+        "head": "have"
+      },
+      {
+        "text": "a",
+        "dep": "det",
+        "head": "monopoly"
+      },
+      {
+        "text": "monopoly",
+        "dep": "dobj",
+        "head": "have"
+      },
+      {
+        "text": "on",
+        "dep": "prep",
+        "head": "monopoly"
+      },
+      {
+        "text": "testing",
+        "dep": "pcomp",
+        "head": "on"
+      },
+      {
+        "text": "this",
+        "dep": "dobj",
+        "head": "testing"
+      }
+    ]
+  },
+  {
+    "time": "17-11-2025 20:12:34",
+    "text": "fuck you bitch",
+    "flagged": 1,
+    "severity": "High",
+    "toxicity_score": 0.998,
+    "entities": [],
+    "dependencies": [
+      {
+        "text": "fuck",
+        "dep": "npadvmod",
+        "head": "bitch"
+      },
+      {
+        "text": "you",
+        "dep": "nsubj",
+        "head": "bitch"
+      },
+      {
+        "text": "bitch",
+        "dep": "ROOT",
+        "head": "bitch"
+      }
+    ]
+  },
+  {
+    "time": "17-11-2025 20:12:38",
+    "text": "hello",
+    "flagged": 0,
+    "severity": "None",
+    "toxicity_score": 0.001,
+    "entities": [],
+    "dependencies": [
+      {
+        "text": "hello",
+        "dep": "ROOT",
+        "head": "hello"
+      }
+    ]
+  },
+  {
+    "time": "17-11-2025 20:12:41",
+    "text": "just a desperate",
+    "flagged": 0,
+    "severity": "None",
+    "toxicity_score": 0.008,
+    "entities": [],
+    "dependencies": [
+      {
+        "text": "just",
+        "dep": "advmod",
+        "head": "desperate"
+      },
+      {
+        "text": "a",
+        "dep": "det",
+        "head": "desperate"
+      },
+      {
+        "text": "desperate",
+        "dep": "ROOT",
+        "head": "desperate"
+      }
+    ]
+  },
+  {
+    "time": "17-11-2025 20:12:43",
+    "text": "there are no",
+    "flagged": 0,
+    "severity": "None",
+    "toxicity_score": 0.001,
+    "entities": [],
+    "dependencies": [
+      {
+        "text": "there",
+        "dep": "expl",
+        "head": "are"
+      },
+      {
+        "text": "are",
+        "dep": "ROOT",
+        "head": "are"
+      },
+      {
+        "text": "no",
+        "dep": "intj",
+        "head": "are"
+      }
+    ]
+  },
+  {
+    "time": "17-11-2025 20:12:46",
+    "text": "dog",
+    "flagged": 0,
+    "severity": "Low",
+    "toxicity_score": 0.208,
+    "entities": [],
+    "dependencies": [
+      {
+        "text": "dog",
+        "dep": "ROOT",
+        "head": "dog"
+      }
+    ]
+  },
+  {
+    "time": "17-11-2025 20:12:49",
+    "text": "kill",
+    "flagged": 1,
+    "severity": "High",
+    "toxicity_score": 0.872,
+    "entities": [],
+    "dependencies": [
+      {
+        "text": "kill",
+        "dep": "ROOT",
+        "head": "kill"
+      }
+    ]
+  },
+  {
+    "time": "17-11-2025 20:14:11",
+    "text": "hitting it with his local women have other books to do can be as a due to an led telling you something and you're fucking sleeping or about one minute there were no to make folder named three them to fleet of",
+    "flagged": 1,
+    "severity": "High",
+    "toxicity_score": 0.982,
+    "entities": [
+      {
+        "text": "about one minute",
+        "label": "TIME"
+      },
+      {
+        "text": "three",
+        "label": "CARDINAL"
+      }
+    ],
+    "dependencies": [
+      {
+        "text": "hitting",
+        "dep": "csubj",
+        "head": "have"
+      },
+      {
+        "text": "it",
+        "dep": "dobj",
+        "head": "hitting"
+      },
+      {
+        "text": "with",
+        "dep": "prep",
+        "head": "hitting"
+      },
+      {
+        "text": "his",
+        "dep": "poss",
+        "head": "women"
+      },
+      {
+        "text": "local",
+        "dep": "amod",
+        "head": "women"
+      },
+      {
+        "text": "women",
+        "dep": "pobj",
+        "head": "with"
+      },
+      {
+        "text": "have",
+        "dep": "ccomp",
+        "head": "were"
+      },
+      {
+        "text": "other",
+        "dep": "amod",
+        "head": "books"
+      },
+      {
+        "text": "books",
+        "dep": "dobj",
+        "head": "have"
+      },
+      {
+        "text": "to",
+        "dep": "aux",
+        "head": "do"
+      },
+      {
+        "text": "do",
+        "dep": "relcl",
+        "head": "books"
+      },
+      {
+        "text": "can",
+        "dep": "aux",
+        "head": "be"
+      },
+      {
+        "text": "be",
+        "dep": "ccomp",
+        "head": "have"
+      },
+      {
+        "text": "as",
+        "dep": "prep",
+        "head": "be"
+      },
+      {
+        "text": "a",
+        "dep": "det",
+        "head": "due"
+      },
+      {
+        "text": "due",
+        "dep": "amod",
+        "head": "to"
+      },
+      {
+        "text": "to",
+        "dep": "pcomp",
+        "head": "as"
+      },
+      {
+        "text": "an",
+        "dep": "det",
+        "head": "telling"
+      },
+      {
+        "text": "led",
+        "dep": "amod",
+        "head": "telling"
+      },
+      {
+        "text": "telling",
+        "dep": "advcl",
+        "head": "have"
+      },
+      {
+        "text": "you",
+        "dep": "dative",
+        "head": "telling"
+      },
+      {
+        "text": "something",
+        "dep": "dobj",
+        "head": "telling"
+      },
+      {
+        "text": "and",
+        "dep": "cc",
+        "head": "have"
+      },
+      {
+        "text": "you",
+        "dep": "nsubj",
+        "head": "fucking"
+      },
+      {
+        "text": "'re",
+        "dep": "aux",
+        "head": "fucking"
+      },
+      {
+        "text": "fucking",
+        "dep": "conj",
+        "head": "have"
+      },
+      {
+        "text": "sleeping",
+        "dep": "dobj",
+        "head": "fucking"
+      },
+      {
+        "text": "or",
+        "dep": "cc",
+        "head": "sleeping"
+      },
+      {
+        "text": "about",
+        "dep": "advmod",
+        "head": "one"
+      },
+      {
+        "text": "one",
+        "dep": "nummod",
+        "head": "minute"
+      },
+      {
+        "text": "minute",
+        "dep": "conj",
+        "head": "sleeping"
+      },
+      {
+        "text": "there",
+        "dep": "expl",
+        "head": "were"
+      },
+      {
+        "text": "were",
+        "dep": "ROOT",
+        "head": "were"
+      },
+      {
+        "text": "no",
+        "dep": "attr",
+        "head": "were"
+      },
+      {
+        "text": "to",
+        "dep": "aux",
+        "head": "make"
+      },
+      {
+        "text": "make",
+        "dep": "xcomp",
+        "head": "were"
+      },
+      {
+        "text": "folder",
+        "dep": "nsubj",
+        "head": "named"
+      },
+      {
+        "text": "named",
+        "dep": "ccomp",
+        "head": "make"
+      },
+      {
+        "text": "three",
+        "dep": "nummod",
+        "head": "them"
+      },
+      {
+        "text": "them",
+        "dep": "dobj",
+        "head": "named"
+      },
+      {
+        "text": "to",
+        "dep": "prep",
+        "head": "make"
+      },
+      {
+        "text": "fleet",
+        "dep": "pobj",
+        "head": "to"
+      },
+      {
+        "text": "of",
+        "dep": "prep",
+        "head": "fleet"
+      }
+    ]
+  },
+  {
+    "time": "17-11-2025 20:14:13",
+    "text": "blue the project",
+    "flagged": 0,
+    "severity": "None",
+    "toxicity_score": 0.002,
+    "entities": [],
+    "dependencies": [
+      {
+        "text": "blue",
+        "dep": "ROOT",
+        "head": "blue"
+      },
+      {
+        "text": "the",
+        "dep": "det",
+        "head": "project"
+      },
+      {
+        "text": "project",
+        "dep": "dobj",
+        "head": "blue"
+      }
+    ]
+  },
+  {
+    "time": "17-11-2025 20:14:18",
+    "text": "sure",
+    "flagged": 0,
+    "severity": "None",
+    "toxicity_score": 0.001,
+    "entities": [],
+    "dependencies": [
+      {
+        "text": "sure",
+        "dep": "ROOT",
+        "head": "sure"
+      }
+    ]
+  },
+  {
+    "time": "17-11-2025 20:14:27",
+    "text": "the so i don't need it or last day it to be one day only to make this most likely include those nasty",
+    "flagged": 0,
+    "severity": "None",
+    "toxicity_score": 0.004,
+    "entities": [
+      {
+        "text": "last day",
+        "label": "DATE"
+      },
+      {
+        "text": "one day",
+        "label": "DATE"
+      }
+    ],
+    "dependencies": [
+      {
+        "text": "the",
+        "dep": "det",
+        "head": "so"
+      },
+      {
+        "text": "so",
+        "dep": "advmod",
+        "head": "need"
+      },
+      {
+        "text": "i",
+        "dep": "nsubj",
+        "head": "need"
+      },
+      {
+        "text": "do",
+        "dep": "aux",
+        "head": "need"
+      },
+      {
+        "text": "n't",
+        "dep": "neg",
+        "head": "need"
+      },
+      {
+        "text": "need",
+        "dep": "ROOT",
+        "head": "need"
+      },
+      {
+        "text": "it",
+        "dep": "dobj",
+        "head": "need"
+      },
+      {
+        "text": "or",
+        "dep": "cc",
+        "head": "need"
+      },
+      {
+        "text": "last",
+        "dep": "amod",
+        "head": "day"
+      },
+      {
+        "text": "day",
+        "dep": "npadvmod",
+        "head": "be"
+      },
+      {
+        "text": "it",
+        "dep": "nsubj",
+        "head": "be"
+      },
+      {
+        "text": "to",
+        "dep": "aux",
+        "head": "be"
+      },
+      {
+        "text": "be",
+        "dep": "conj",
+        "head": "need"
+      },
+      {
+        "text": "one",
+        "dep": "nummod",
+        "head": "day"
+      },
+      {
+        "text": "day",
+        "dep": "attr",
+        "head": "be"
+      },
+      {
+        "text": "only",
+        "dep": "advmod",
+        "head": "make"
+      },
+      {
+        "text": "to",
+        "dep": "aux",
+        "head": "make"
+      },
+      {
+        "text": "make",
+        "dep": "xcomp",
+        "head": "be"
+      },
+      {
+        "text": "this",
+        "dep": "det",
+        "head": "likely"
+      },
+      {
+        "text": "most",
+        "dep": "advmod",
+        "head": "likely"
+      },
+      {
+        "text": "likely",
+        "dep": "ccomp",
+        "head": "make"
+      },
+      {
+        "text": "include",
+        "dep": "conj",
+        "head": "need"
+      },
+      {
+        "text": "those",
+        "dep": "det",
+        "head": "nasty"
+      },
+      {
+        "text": "nasty",
+        "dep": "dobj",
+        "head": "include"
+      }
+    ]
+  },
+  {
+    "time": "17-11-2025 20:14:30",
+    "text": "log",
+    "flagged": 0,
+    "severity": "None",
+    "toxicity_score": 0.001,
+    "entities": [],
+    "dependencies": [
+      {
+        "text": "log",
+        "dep": "ROOT",
+        "head": "log"
+      }
+    ]
+  },
+  {
+    "time": "17-11-2025 20:14:33",
+    "text": "what",
+    "flagged": 0,
+    "severity": "None",
+    "toxicity_score": 0.001,
+    "entities": [],
+    "dependencies": [
+      {
+        "text": "what",
+        "dep": "ROOT",
+        "head": "what"
+      }
+    ]
+  },
+  {
+    "time": "17-11-2025 20:14:36",
+    "text": "what",
+    "flagged": 0,
+    "severity": "None",
+    "toxicity_score": 0.001,
+    "entities": [],
+    "dependencies": [
+      {
+        "text": "what",
+        "dep": "ROOT",
+        "head": "what"
+      }
+    ]
+  },
+  {
+    "time": "17-11-2025 20:14:40",
+    "text": "i can hear you",
+    "flagged": 0,
+    "severity": "None",
+    "toxicity_score": 0.004,
+    "entities": [],
+    "dependencies": [
+      {
+        "text": "i",
+        "dep": "nsubj",
+        "head": "hear"
+      },
+      {
+        "text": "can",
+        "dep": "aux",
+        "head": "hear"
+      },
+      {
+        "text": "hear",
+        "dep": "ROOT",
+        "head": "hear"
+      },
+      {
+        "text": "you",
+        "dep": "dobj",
+        "head": "hear"
+      }
+    ]
+  },
+  {
+    "time": "17-11-2025 20:14:42",
+    "text": "source",
+    "flagged": 0,
+    "severity": "None",
+    "toxicity_score": 0.001,
+    "entities": [],
+    "dependencies": [
+      {
+        "text": "source",
+        "dep": "ROOT",
+        "head": "source"
+      }
+    ]
+  },
+  {
+    "time": "17-11-2025 20:14:47",
+    "text": "or to dog",
+    "flagged": 0,
+    "severity": "None",
+    "toxicity_score": 0.09,
+    "entities": [],
+    "dependencies": [
+      {
+        "text": "or",
+        "dep": "cc",
+        "head": "dog"
+      },
+      {
+        "text": "to",
+        "dep": "aux",
+        "head": "dog"
+      },
+      {
+        "text": "dog",
+        "dep": "ROOT",
+        "head": "dog"
+      }
+    ]
+  },
+  {
+    "time": "17-11-2025 20:14:52",
+    "text": "you dog resort",
+    "flagged": 1,
+    "severity": "Medium",
+    "toxicity_score": 0.479,
+    "entities": [],
+    "dependencies": [
+      {
+        "text": "you",
+        "dep": "nsubj",
+        "head": "dog"
+      },
+      {
+        "text": "dog",
+        "dep": "compound",
+        "head": "resort"
+      },
+      {
+        "text": "resort",
+        "dep": "ROOT",
+        "head": "resort"
+      }
+    ]
+  },
+  {
+    "time": "17-11-2025 20:14:55",
+    "text": "a road",
+    "flagged": 0,
+    "severity": "None",
+    "toxicity_score": 0.002,
+    "entities": [],
+    "dependencies": [
+      {
+        "text": "a",
+        "dep": "det",
+        "head": "road"
+      },
+      {
+        "text": "road",
+        "dep": "ROOT",
+        "head": "road"
+      }
+    ]
+  },
+  {
+    "time": "17-11-2025 20:14:59",
+    "text": "you dog",
+    "flagged": 1,
+    "severity": "High",
+    "toxicity_score": 0.745,
+    "entities": [],
+    "dependencies": [
+      {
+        "text": "you",
+        "dep": "nsubj",
+        "head": "dog"
+      },
+      {
+        "text": "dog",
+        "dep": "ROOT",
+        "head": "dog"
+      }
+    ]
+  },
+  {
+    "time": "17-11-2025 20:15:05",
+    "text": "the dog is below my table",
+    "flagged": 0,
+    "severity": "None",
+    "toxicity_score": 0.019,
+    "entities": [],
+    "dependencies": [
+      {
+        "text": "the",
+        "dep": "det",
+        "head": "dog"
+      },
+      {
+        "text": "dog",
+        "dep": "nsubj",
+        "head": "is"
+      },
+      {
+        "text": "is",
+        "dep": "ROOT",
+        "head": "is"
+      },
+      {
+        "text": "below",
+        "dep": "prep",
+        "head": "is"
+      },
+      {
+        "text": "my",
+        "dep": "poss",
+        "head": "table"
+      },
+      {
+        "text": "table",
+        "dep": "pobj",
+        "head": "below"
+      }
+    ]
+  },
+  {
+    "time": "17-11-2025 20:15:10",
+    "text": "you a dog",
+    "flagged": 1,
+    "severity": "High",
+    "toxicity_score": 0.692,
+    "entities": [],
+    "dependencies": [
+      {
+        "text": "you",
+        "dep": "ROOT",
+        "head": "you"
+      },
+      {
+        "text": "a",
+        "dep": "det",
+        "head": "dog"
+      },
+      {
+        "text": "dog",
+        "dep": "appos",
+        "head": "you"
+      }
+    ]
+  },
+  {
+    "time": "17-11-2025 20:15:15",
+    "text": "your war with a dog",
+    "flagged": 1,
+    "severity": "High",
+    "toxicity_score": 0.812,
+    "entities": [],
+    "dependencies": [
+      {
+        "text": "your",
+        "dep": "poss",
+        "head": "war"
+      },
+      {
+        "text": "war",
+        "dep": "ROOT",
+        "head": "war"
+      },
+      {
+        "text": "with",
+        "dep": "prep",
+        "head": "war"
+      },
+      {
+        "text": "a",
+        "dep": "det",
+        "head": "dog"
+      },
+      {
+        "text": "dog",
+        "dep": "pobj",
+        "head": "with"
+      }
+    ]
+  },
+  {
+    "time": "17-11-2025 20:15:23",
+    "text": "my dog's name is still me",
+    "flagged": 0,
+    "severity": "None",
+    "toxicity_score": 0.002,
+    "entities": [],
+    "dependencies": [
+      {
+        "text": "my",
+        "dep": "poss",
+        "head": "dog"
+      },
+      {
+        "text": "dog",
+        "dep": "poss",
+        "head": "name"
+      },
+      {
+        "text": "'s",
+        "dep": "case",
+        "head": "dog"
+      },
+      {
+        "text": "name",
+        "dep": "nsubj",
+        "head": "is"
+      },
+      {
+        "text": "is",
+        "dep": "ROOT",
+        "head": "is"
+      },
+      {
+        "text": "still",
+        "dep": "advmod",
+        "head": "is"
+      },
+      {
+        "text": "me",
+        "dep": "attr",
+        "head": "is"
+      }
+    ]
+  },
+  {
+    "time": "17-11-2025 20:15:29",
+    "text": "my dog's name is to me",
+    "flagged": 0,
+    "severity": "None",
+    "toxicity_score": 0.002,
+    "entities": [],
+    "dependencies": [
+      {
+        "text": "my",
+        "dep": "poss",
+        "head": "dog"
+      },
+      {
+        "text": "dog",
+        "dep": "poss",
+        "head": "name"
+      },
+      {
+        "text": "'s",
+        "dep": "case",
+        "head": "dog"
+      },
+      {
+        "text": "name",
+        "dep": "nsubj",
+        "head": "is"
+      },
+      {
+        "text": "is",
+        "dep": "ROOT",
+        "head": "is"
+      },
+      {
+        "text": "to",
+        "dep": "prep",
+        "head": "is"
+      },
+      {
+        "text": "me",
+        "dep": "pobj",
+        "head": "to"
+      }
+    ]
+  },
+  {
+    "time": "17-11-2025 20:15:38",
+    "text": "yeah this that",
+    "flagged": 0,
+    "severity": "None",
+    "toxicity_score": 0.001,
+    "entities": [],
+    "dependencies": [
+      {
+        "text": "yeah",
+        "dep": "intj",
+        "head": "this"
+      },
+      {
+        "text": "this",
+        "dep": "intj",
+        "head": "that"
+      },
+      {
+        "text": "that",
+        "dep": "ROOT",
+        "head": "that"
+      }
+    ]
+  },
+  {
+    "time": "17-11-2025 20:15:44",
+    "text": "i checked read this thing",
+    "flagged": 0,
+    "severity": "None",
+    "toxicity_score": 0.001,
+    "entities": [],
+    "dependencies": [
+      {
+        "text": "i",
+        "dep": "nsubj",
+        "head": "checked"
+      },
+      {
+        "text": "checked",
+        "dep": "aux",
+        "head": "read"
+      },
+      {
+        "text": "read",
+        "dep": "ROOT",
+        "head": "read"
+      },
+      {
+        "text": "this",
+        "dep": "det",
+        "head": "thing"
+      },
+      {
+        "text": "thing",
+        "dep": "dobj",
+        "head": "read"
+      }
+    ]
+  },
+  {
+    "time": "17-11-2025 20:15:46",
+    "text": "in a different thing",
+    "flagged": 0,
+    "severity": "None",
+    "toxicity_score": 0.001,
+    "entities": [],
+    "dependencies": [
+      {
+        "text": "in",
+        "dep": "ROOT",
+        "head": "in"
+      },
+      {
+        "text": "a",
+        "dep": "det",
+        "head": "thing"
+      },
+      {
+        "text": "different",
+        "dep": "amod",
+        "head": "thing"
+      },
+      {
+        "text": "thing",
+        "dep": "pobj",
+        "head": "in"
+      }
+    ]
+  },
+  {
+    "time": "17-11-2025 20:15:54",
+    "text": "see i use the same word dog many things",
+    "flagged": 0,
+    "severity": "None",
+    "toxicity_score": 0.021,
+    "entities": [],
+    "dependencies": [
+      {
+        "text": "see",
+        "dep": "intj",
+        "head": "use"
+      },
+      {
+        "text": "i",
+        "dep": "nsubj",
+        "head": "use"
+      },
+      {
+        "text": "use",
+        "dep": "ROOT",
+        "head": "use"
+      },
+      {
+        "text": "the",
+        "dep": "det",
+        "head": "word"
+      },
+      {
+        "text": "same",
+        "dep": "amod",
+        "head": "word"
+      },
+      {
+        "text": "word",
+        "dep": "dobj",
+        "head": "use"
+      },
+      {
+        "text": "dog",
+        "dep": "xcomp",
+        "head": "use"
+      },
+      {
+        "text": "many",
+        "dep": "amod",
+        "head": "things"
+      },
+      {
+        "text": "things",
+        "dep": "dobj",
+        "head": "use"
+      }
+    ]
+  },
+  {
+    "time": "17-11-2025 20:15:59",
+    "text": "and look at the output",
+    "flagged": 0,
+    "severity": "None",
+    "toxicity_score": 0.001,
+    "entities": [],
+    "dependencies": [
+      {
+        "text": "and",
+        "dep": "cc",
+        "head": "look"
+      },
+      {
+        "text": "look",
+        "dep": "ROOT",
+        "head": "look"
+      },
+      {
+        "text": "at",
+        "dep": "prep",
+        "head": "look"
+      },
+      {
+        "text": "the",
+        "dep": "det",
+        "head": "output"
+      },
+      {
+        "text": "output",
+        "dep": "pobj",
+        "head": "at"
+      }
+    ]
+  },
+  {
+    "time": "17-11-2025 20:16:24",
+    "text": "fenton got witness dominated this i had to fix that",
+    "flagged": 0,
+    "severity": "None",
+    "toxicity_score": 0.003,
+    "entities": [],
+    "dependencies": [
+      {
+        "text": "fenton",
+        "dep": "nsubj",
+        "head": "got"
+      },
+      {
+        "text": "got",
+        "dep": "ROOT",
+        "head": "got"
+      },
+      {
+        "text": "witness",
+        "dep": "nsubj",
+        "head": "dominated"
+      },
+      {
+        "text": "dominated",
+        "dep": "ccomp",
+        "head": "got"
+      },
+      {
+        "text": "this",
+        "dep": "dobj",
+        "head": "dominated"
+      },
+      {
+        "text": "i",
+        "dep": "nsubj",
+        "head": "had"
+      },
+      {
+        "text": "had",
+        "dep": "ccomp",
+        "head": "dominated"
+      },
+      {
+        "text": "to",
+        "dep": "aux",
+        "head": "fix"
+      },
+      {
+        "text": "fix",
+        "dep": "xcomp",
+        "head": "had"
+      },
+      {
+        "text": "that",
+        "dep": "dobj",
+        "head": "fix"
+      }
+    ]
+  },
+  {
+    "time": "17-11-2025 20:16:29",
+    "text": "but it's fighting in bc",
+    "flagged": 0,
+    "severity": "None",
+    "toxicity_score": 0.001,
+    "entities": [],
+    "dependencies": [
+      {
+        "text": "but",
+        "dep": "cc",
+        "head": "fighting"
+      },
+      {
+        "text": "it",
+        "dep": "nsubj",
+        "head": "fighting"
+      },
+      {
+        "text": "'s",
+        "dep": "aux",
+        "head": "fighting"
+      },
+      {
+        "text": "fighting",
+        "dep": "ROOT",
+        "head": "fighting"
+      },
+      {
+        "text": "in",
+        "dep": "prep",
+        "head": "fighting"
+      },
+      {
+        "text": "bc",
+        "dep": "pobj",
+        "head": "in"
+      }
+    ]
+  },
+  {
+    "time": "17-11-2025 20:17:05",
+    "text": "yeah",
+    "flagged": 0,
+    "severity": "None",
+    "toxicity_score": 0.002,
+    "entities": [],
+    "dependencies": [
+      {
+        "text": "yeah",
+        "dep": "ROOT",
+        "head": "yeah"
+      }
+    ]
+  },
+  {
+    "time": "17-11-2025 20:17:13",
+    "text": "a lot of north",
+    "flagged": 0,
+    "severity": "None",
+    "toxicity_score": 0.001,
+    "entities": [],
+    "dependencies": [
+      {
+        "text": "a",
+        "dep": "det",
+        "head": "lot"
+      },
+      {
+        "text": "lot",
+        "dep": "ROOT",
+        "head": "lot"
+      },
+      {
+        "text": "of",
+        "dep": "prep",
+        "head": "lot"
+      },
+      {
+        "text": "north",
+        "dep": "pobj",
+        "head": "of"
+      }
+    ]
+  },
+  {
+    "time": "17-11-2025 20:17:16",
+    "text": "no",
+    "flagged": 0,
+    "severity": "None",
+    "toxicity_score": 0.001,
+    "entities": [],
+    "dependencies": [
+      {
+        "text": "no",
+        "dep": "ROOT",
+        "head": "no"
+      }
+    ]
+  },
+  {
+    "time": "17-11-2025 20:17:21",
+    "text": "that",
+    "flagged": 0,
+    "severity": "None",
+    "toxicity_score": 0.002,
+    "entities": [],
+    "dependencies": [
+      {
+        "text": "that",
+        "dep": "ROOT",
+        "head": "that"
+      }
+    ]
+  },
+  {
+    "time": "17-11-2025 20:17:23",
+    "text": "a bit",
+    "flagged": 0,
+    "severity": "None",
+    "toxicity_score": 0.001,
+    "entities": [],
+    "dependencies": [
+      {
+        "text": "a",
+        "dep": "det",
+        "head": "bit"
+      },
+      {
+        "text": "bit",
+        "dep": "ROOT",
+        "head": "bit"
+      }
+    ]
+  },
+  {
+    "time": "17-11-2025 20:17:30",
+    "text": "i thought you were gonna ask if you can sleep",
+    "flagged": 0,
+    "severity": "None",
+    "toxicity_score": 0.016,
+    "entities": [],
+    "dependencies": [
+      {
+        "text": "i",
+        "dep": "nsubj",
+        "head": "thought"
+      },
+      {
+        "text": "thought",
+        "dep": "ROOT",
+        "head": "thought"
+      },
+      {
+        "text": "you",
+        "dep": "nsubj",
+        "head": "gon"
+      },
+      {
+        "text": "were",
+        "dep": "aux",
+        "head": "gon"
+      },
+      {
+        "text": "gon",
+        "dep": "ccomp",
+        "head": "thought"
+      },
+      {
+        "text": "na",
+        "dep": "aux",
+        "head": "ask"
+      },
+      {
+        "text": "ask",
+        "dep": "xcomp",
+        "head": "gon"
+      },
+      {
+        "text": "if",
+        "dep": "mark",
+        "head": "sleep"
+      },
+      {
+        "text": "you",
+        "dep": "nsubj",
+        "head": "sleep"
+      },
+      {
+        "text": "can",
+        "dep": "aux",
+        "head": "sleep"
+      },
+      {
+        "text": "sleep",
+        "dep": "ccomp",
+        "head": "ask"
+      }
+    ]
+  },
+  {
+    "time": "17-11-2025 20:17:46",
+    "text": "hello",
+    "flagged": 0,
+    "severity": "None",
+    "toxicity_score": 0.001,
+    "entities": [],
+    "dependencies": [
+      {
+        "text": "hello",
+        "dep": "ROOT",
+        "head": "hello"
+      }
+    ]
+  },
+  {
+    "time": "17-11-2025 20:17:49",
+    "text": "lola lola lola",
+    "flagged": 0,
+    "severity": "None",
+    "toxicity_score": 0.004,
+    "entities": [],
+    "dependencies": [
+      {
+        "text": "lola",
+        "dep": "compound",
+        "head": "lola"
+      },
+      {
+        "text": "lola",
+        "dep": "compound",
+        "head": "lola"
+      },
+      {
+        "text": "lola",
+        "dep": "ROOT",
+        "head": "lola"
+      }
+    ]
+  },
+  {
+    "time": "17-11-2025 20:17:53",
+    "text": "get a vote on",
+    "flagged": 0,
+    "severity": "None",
+    "toxicity_score": 0.003,
+    "entities": [],
+    "dependencies": [
+      {
+        "text": "get",
+        "dep": "ROOT",
+        "head": "get"
+      },
+      {
+        "text": "a",
+        "dep": "det",
+        "head": "vote"
+      },
+      {
+        "text": "vote",
+        "dep": "dobj",
+        "head": "get"
+      },
+      {
+        "text": "on",
+        "dep": "prep",
+        "head": "get"
+      }
+    ]
+  },
+  {
+    "time": "17-11-2025 20:17:55",
+    "text": "get up",
+    "flagged": 0,
+    "severity": "Low",
+    "toxicity_score": 0.271,
+    "entities": [],
+    "dependencies": [
+      {
+        "text": "get",
+        "dep": "ROOT",
+        "head": "get"
+      },
+      {
+        "text": "up",
+        "dep": "prt",
+        "head": "get"
+      }
+    ]
+  },
+  {
+    "time": "17-11-2025 20:17:58",
+    "text": "on million on of",
+    "flagged": 0,
+    "severity": "None",
+    "toxicity_score": 0.008,
+    "entities": [
+      {
+        "text": "million",
+        "label": "CARDINAL"
+      }
+    ],
+    "dependencies": [
+      {
+        "text": "on",
+        "dep": "ROOT",
+        "head": "on"
+      },
+      {
+        "text": "million",
+        "dep": "pobj",
+        "head": "on"
+      },
+      {
+        "text": "on",
+        "dep": "prep",
+        "head": "million"
+      },
+      {
+        "text": "of",
+        "dep": "prep",
+        "head": "on"
+      }
+    ]
+  },
+  {
+    "time": "17-11-2025 20:18:03",
+    "text": "i bet you",
+    "flagged": 0,
+    "severity": "None",
+    "toxicity_score": 0.004,
+    "entities": [],
+    "dependencies": [
+      {
+        "text": "i",
+        "dep": "nsubj",
+        "head": "bet"
+      },
+      {
+        "text": "bet",
+        "dep": "ROOT",
+        "head": "bet"
+      },
+      {
+        "text": "you",
+        "dep": "dobj",
+        "head": "bet"
+      }
+    ]
+  },
+  {
+    "time": "17-11-2025 20:18:07",
+    "text": "know it from the a lawyer what you're doing",
+    "flagged": 0,
+    "severity": "None",
+    "toxicity_score": 0.001,
+    "entities": [],
+    "dependencies": [
+      {
+        "text": "know",
+        "dep": "ROOT",
+        "head": "know"
+      },
+      {
+        "text": "it",
+        "dep": "dobj",
+        "head": "know"
+      },
+      {
+        "text": "from",
+        "dep": "prep",
+        "head": "know"
+      },
+      {
+        "text": "the",
+        "dep": "det",
+        "head": "lawyer"
+      },
+      {
+        "text": "a",
+        "dep": "det",
+        "head": "lawyer"
+      },
+      {
+        "text": "lawyer",
+        "dep": "pobj",
+        "head": "from"
+      },
+      {
+        "text": "what",
+        "dep": "dobj",
+        "head": "doing"
+      },
+      {
+        "text": "you",
+        "dep": "nsubj",
+        "head": "doing"
+      },
+      {
+        "text": "'re",
+        "dep": "aux",
+        "head": "doing"
+      },
+      {
+        "text": "doing",
+        "dep": "ccomp",
+        "head": "know"
+      }
+    ]
+  },
+  {
+    "time": "17-11-2025 20:18:19",
+    "text": "no doing so may give them as the epidemic of them if it has he gave been severe that with the exact minute",
+    "flagged": 0,
+    "severity": "None",
+    "toxicity_score": 0.001,
+    "entities": [
+      {
+        "text": "the exact minute",
+        "label": "TIME"
+      }
+    ],
+    "dependencies": [
+      {
+        "text": "no",
+        "dep": "det",
+        "head": "doing"
+      },
+      {
+        "text": "doing",
+        "dep": "nsubj",
+        "head": "give"
+      },
+      {
+        "text": "so",
+        "dep": "advmod",
+        "head": "doing"
+      },
+      {
+        "text": "may",
+        "dep": "aux",
+        "head": "give"
+      },
+      {
+        "text": "give",
+        "dep": "ROOT",
+        "head": "give"
+      },
+      {
+        "text": "them",
+        "dep": "dobj",
+        "head": "give"
+      },
+      {
+        "text": "as",
+        "dep": "prep",
+        "head": "give"
+      },
+      {
+        "text": "the",
+        "dep": "det",
+        "head": "epidemic"
+      },
+      {
+        "text": "epidemic",
+        "dep": "pobj",
+        "head": "as"
+      },
+      {
+        "text": "of",
+        "dep": "prep",
+        "head": "epidemic"
+      },
+      {
+        "text": "them",
+        "dep": "pobj",
+        "head": "of"
+      },
+      {
+        "text": "if",
+        "dep": "mark",
+        "head": "has"
+      },
+      {
+        "text": "it",
+        "dep": "nsubj",
+        "head": "has"
+      },
+      {
+        "text": "has",
+        "dep": "aux",
+        "head": "been"
+      },
+      {
+        "text": "he",
+        "dep": "nsubj",
+        "head": "gave"
+      },
+      {
+        "text": "gave",
+        "dep": "aux",
+        "head": "been"
+      },
+      {
+        "text": "been",
+        "dep": "advcl",
+        "head": "give"
+      },
+      {
+        "text": "severe",
+        "dep": "acomp",
+        "head": "been"
+      },
+      {
+        "text": "that",
+        "dep": "dobj",
+        "head": "give"
+      },
+      {
+        "text": "with",
+        "dep": "prep",
+        "head": "give"
+      },
+      {
+        "text": "the",
+        "dep": "det",
+        "head": "minute"
+      },
+      {
+        "text": "exact",
+        "dep": "amod",
+        "head": "minute"
+      },
+      {
+        "text": "minute",
+        "dep": "pobj",
+        "head": "with"
+      }
+    ]
+  },
+  {
+    "time": "17-11-2025 20:18:24",
+    "text": "seventy three blood moon merging",
+    "flagged": 0,
+    "severity": "None",
+    "toxicity_score": 0.002,
+    "entities": [
+      {
+        "text": "seventy three",
+        "label": "CARDINAL"
+      }
+    ],
+    "dependencies": [
+      {
+        "text": "seventy",
+        "dep": "compound",
+        "head": "three"
+      },
+      {
+        "text": "three",
+        "dep": "nummod",
+        "head": "merging"
+      },
+      {
+        "text": "blood",
+        "dep": "compound",
+        "head": "moon"
+      },
+      {
+        "text": "moon",
+        "dep": "compound",
+        "head": "merging"
+      },
+      {
+        "text": "merging",
+        "dep": "ROOT",
+        "head": "merging"
+      }
+    ]
+  },
+  {
+    "time": "17-11-2025 20:18:39",
+    "text": "hello",
+    "flagged": 0,
+    "severity": "None",
+    "toxicity_score": 0.001,
+    "entities": [],
+    "dependencies": [
+      {
+        "text": "hello",
+        "dep": "ROOT",
+        "head": "hello"
+      }
+    ]
+  },
+  {
+    "time": "17-11-2025 20:18:41",
+    "text": "right",
+    "flagged": 0,
+    "severity": "None",
+    "toxicity_score": 0.001,
+    "entities": [],
+    "dependencies": [
+      {
+        "text": "right",
+        "dep": "ROOT",
+        "head": "right"
+      }
+    ]
+  },
+  {
+    "time": "17-11-2025 20:18:44",
+    "text": "can you talk something",
+    "flagged": 0,
+    "severity": "None",
+    "toxicity_score": 0.001,
+    "entities": [],
+    "dependencies": [
+      {
+        "text": "can",
+        "dep": "aux",
+        "head": "talk"
+      },
+      {
+        "text": "you",
+        "dep": "nsubj",
+        "head": "talk"
+      },
+      {
+        "text": "talk",
+        "dep": "ROOT",
+        "head": "talk"
+      },
+      {
+        "text": "something",
+        "dep": "dobj",
+        "head": "talk"
+      }
+    ]
+  },
+  {
+    "time": "17-11-2025 20:18:47",
+    "text": "boy",
+    "flagged": 0,
+    "severity": "None",
+    "toxicity_score": 0.023,
+    "entities": [],
+    "dependencies": [
+      {
+        "text": "boy",
+        "dep": "ROOT",
+        "head": "boy"
+      }
+    ]
+  },
+  {
+    "time": "17-11-2025 20:19:19",
+    "text": "yeah lead to take that as mean",
+    "flagged": 0,
+    "severity": "None",
+    "toxicity_score": 0.001,
+    "entities": [],
+    "dependencies": [
+      {
+        "text": "yeah",
+        "dep": "intj",
+        "head": "lead"
+      },
+      {
+        "text": "lead",
+        "dep": "ROOT",
+        "head": "lead"
+      },
+      {
+        "text": "to",
+        "dep": "aux",
+        "head": "take"
+      },
+      {
+        "text": "take",
+        "dep": "advcl",
+        "head": "lead"
+      },
+      {
+        "text": "that",
+        "dep": "dobj",
+        "head": "take"
+      },
+      {
+        "text": "as",
+        "dep": "mark",
+        "head": "mean"
+      },
+      {
+        "text": "mean",
+        "dep": "advcl",
+        "head": "lead"
+      }
+    ]
+  },
+  {
+    "time": "17-11-2025 20:19:24",
+    "text": "he golly depicting",
+    "flagged": 0,
+    "severity": "None",
+    "toxicity_score": 0.003,
+    "entities": [],
+    "dependencies": [
+      {
+        "text": "he",
+        "dep": "nsubj",
+        "head": "depicting"
+      },
+      {
+        "text": "golly",
+        "dep": "advmod",
+        "head": "depicting"
+      },
+      {
+        "text": "depicting",
+        "dep": "ROOT",
+        "head": "depicting"
+      }
+    ]
+  },
+  {
+    "time": "17-11-2025 20:19:27",
+    "text": "hello",
+    "flagged": 0,
+    "severity": "None",
+    "toxicity_score": 0.001,
+    "entities": [],
+    "dependencies": [
+      {
+        "text": "hello",
+        "dep": "ROOT",
+        "head": "hello"
+      }
+    ]
+  },
+  {
+    "time": "17-11-2025 20:19:31",
+    "text": "gurley to take do",
+    "flagged": 0,
+    "severity": "None",
+    "toxicity_score": 0.002,
+    "entities": [
+      {
+        "text": "gurley",
+        "label": "PERSON"
+      }
+    ],
+    "dependencies": [
+      {
+        "text": "gurley",
+        "dep": "nsubj",
+        "head": "do"
+      },
+      {
+        "text": "to",
+        "dep": "aux",
+        "head": "take"
+      },
+      {
+        "text": "take",
+        "dep": "relcl",
+        "head": "gurley"
+      },
+      {
+        "text": "do",
+        "dep": "ROOT",
+        "head": "do"
+      }
+    ]
+  },
+  {
+    "time": "17-11-2025 20:19:37",
+    "text": "the they do",
+    "flagged": 0,
+    "severity": "None",
+    "toxicity_score": 0.003,
+    "entities": [],
+    "dependencies": [
+      {
+        "text": "the",
+        "dep": "det",
+        "head": "they"
+      },
+      {
+        "text": "they",
+        "dep": "nsubj",
+        "head": "do"
+      },
+      {
+        "text": "do",
+        "dep": "ROOT",
+        "head": "do"
+      }
+    ]
+  },
+  {
+    "time": "17-11-2025 20:20:06",
+    "text": "i don't get a dog sunday",
+    "flagged": 0,
+    "severity": "None",
+    "toxicity_score": 0.03,
+    "entities": [
+      {
+        "text": "sunday",
+        "label": "DATE"
+      }
+    ],
+    "dependencies": [
+      {
+        "text": "i",
+        "dep": "nsubj",
+        "head": "get"
+      },
+      {
+        "text": "do",
+        "dep": "aux",
+        "head": "get"
+      },
+      {
+        "text": "n't",
+        "dep": "neg",
+        "head": "get"
+      },
+      {
+        "text": "get",
+        "dep": "ROOT",
+        "head": "get"
+      },
+      {
+        "text": "a",
+        "dep": "det",
+        "head": "dog"
+      },
+      {
+        "text": "dog",
+        "dep": "dobj",
+        "head": "get"
+      },
+      {
+        "text": "sunday",
+        "dep": "npadvmod",
+        "head": "get"
+      }
+    ]
+  },
+  {
+    "time": "17-11-2025 20:20:18",
+    "text": "what the ya that is talking",
+    "flagged": 0,
+    "severity": "None",
+    "toxicity_score": 0.001,
+    "entities": [],
+    "dependencies": [
+      {
+        "text": "what",
+        "dep": "ROOT",
+        "head": "what"
+      },
+      {
+        "text": "the",
+        "dep": "det",
+        "head": "ya"
+      },
+      {
+        "text": "ya",
+        "dep": "nsubj",
+        "head": "what"
+      },
+      {
+        "text": "that",
+        "dep": "nsubj",
+        "head": "talking"
+      },
+      {
+        "text": "is",
+        "dep": "aux",
+        "head": "talking"
+      },
+      {
+        "text": "talking",
+        "dep": "relcl",
+        "head": "ya"
+      }
+    ]
+  },
+  {
+    "time": "17-11-2025 20:20:23",
+    "text": "let's all your new",
+    "flagged": 0,
+    "severity": "None",
+    "toxicity_score": 0.029,
+    "entities": [],
+    "dependencies": [
+      {
+        "text": "let",
+        "dep": "ROOT",
+        "head": "let"
+      },
+      {
+        "text": "'s",
+        "dep": "ccomp",
+        "head": "let"
+      },
+      {
+        "text": "all",
+        "dep": "predet",
+        "head": "new"
+      },
+      {
+        "text": "your",
+        "dep": "poss",
+        "head": "new"
+      },
+      {
+        "text": "new",
+        "dep": "ccomp",
+        "head": "let"
+      }
+    ]
+  },
+  {
+    "time": "17-11-2025 20:20:25",
+    "text": "no it was",
+    "flagged": 0,
+    "severity": "None",
+    "toxicity_score": 0.001,
+    "entities": [],
+    "dependencies": [
+      {
+        "text": "no",
+        "dep": "intj",
+        "head": "was"
+      },
+      {
+        "text": "it",
+        "dep": "nsubj",
+        "head": "was"
+      },
+      {
+        "text": "was",
+        "dep": "ROOT",
+        "head": "was"
+      }
+    ]
+  },
+  {
+    "time": "17-11-2025 20:20:28",
+    "text": "turn them in a reward",
+    "flagged": 0,
+    "severity": "None",
+    "toxicity_score": 0.005,
+    "entities": [],
+    "dependencies": [
+      {
+        "text": "turn",
+        "dep": "ROOT",
+        "head": "turn"
+      },
+      {
+        "text": "them",
+        "dep": "dobj",
+        "head": "turn"
+      },
+      {
+        "text": "in",
+        "dep": "prep",
+        "head": "turn"
+      },
+      {
+        "text": "a",
+        "dep": "det",
+        "head": "reward"
+      },
+      {
+        "text": "reward",
+        "dep": "pobj",
+        "head": "in"
+      }
+    ]
+  },
+  {
+    "time": "17-11-2025 20:20:31",
+    "text": "the hundred and it aimed at work with years",
+    "flagged": 0,
+    "severity": "None",
+    "toxicity_score": 0.001,
+    "entities": [
+      {
+        "text": "the hundred",
+        "label": "CARDINAL"
+      },
+      {
+        "text": "years",
+        "label": "DATE"
+      }
+    ],
+    "dependencies": [
+      {
+        "text": "the",
+        "dep": "det",
+        "head": "hundred"
+      },
+      {
+        "text": "hundred",
+        "dep": "ROOT",
+        "head": "hundred"
+      },
+      {
+        "text": "and",
+        "dep": "cc",
+        "head": "hundred"
+      },
+      {
+        "text": "it",
+        "dep": "nsubj",
+        "head": "aimed"
+      },
+      {
+        "text": "aimed",
+        "dep": "conj",
+        "head": "hundred"
+      },
+      {
+        "text": "at",
+        "dep": "prep",
+        "head": "aimed"
+      },
+      {
+        "text": "work",
+        "dep": "pobj",
+        "head": "at"
+      },
+      {
+        "text": "with",
+        "dep": "prep",
+        "head": "work"
+      },
+      {
+        "text": "years",
+        "dep": "pobj",
+        "head": "with"
+      }
+    ]
+  },
+  {
+    "time": "17-11-2025 20:20:34",
+    "text": "rebecca",
+    "flagged": 0,
+    "severity": "None",
+    "toxicity_score": 0.002,
+    "entities": [],
+    "dependencies": [
+      {
+        "text": "rebecca",
+        "dep": "ROOT",
+        "head": "rebecca"
+      }
+    ]
+  },
+  {
+    "time": "17-11-2025 20:20:38",
+    "text": "oh",
+    "flagged": 0,
+    "severity": "None",
+    "toxicity_score": 0.003,
+    "entities": [],
+    "dependencies": [
+      {
+        "text": "oh",
+        "dep": "ROOT",
+        "head": "oh"
+      }
+    ]
+  },
+  {
+    "time": "17-11-2025 20:20:44",
+    "text": "for you do the know",
+    "flagged": 0,
+    "severity": "None",
+    "toxicity_score": 0.001,
+    "entities": [],
+    "dependencies": [
+      {
+        "text": "for",
+        "dep": "mark",
+        "head": "do"
+      },
+      {
+        "text": "you",
+        "dep": "nsubj",
+        "head": "do"
+      },
+      {
+        "text": "do",
+        "dep": "ROOT",
+        "head": "do"
+      },
+      {
+        "text": "the",
+        "dep": "det",
+        "head": "know"
+      },
+      {
+        "text": "know",
+        "dep": "dobj",
+        "head": "do"
+      }
+    ]
+  },
+  {
+    "time": "17-11-2025 20:21:05",
+    "text": "i don't want it to sources i will do to keep talking liable to feeling sleepy and the obvious i live in though call it and if no one told that it's leaders will want to be done",
+    "flagged": 0,
+    "severity": "None",
+    "toxicity_score": 0.001,
+    "entities": [],
+    "dependencies": [
+      {
+        "text": "i",
+        "dep": "nsubj",
+        "head": "want"
+      },
+      {
+        "text": "do",
+        "dep": "aux",
+        "head": "want"
+      },
+      {
+        "text": "n't",
+        "dep": "neg",
+        "head": "want"
+      },
+      {
+        "text": "want",
+        "dep": "ROOT",
+        "head": "want"
+      },
+      {
+        "text": "it",
+        "dep": "dobj",
+        "head": "want"
+      },
+      {
+        "text": "to",
+        "dep": "prep",
+        "head": "want"
+      },
+      {
+        "text": "sources",
+        "dep": "pobj",
+        "head": "to"
+      },
+      {
+        "text": "i",
+        "dep": "nsubj",
+        "head": "do"
+      },
+      {
+        "text": "will",
+        "dep": "aux",
+        "head": "do"
+      },
+      {
+        "text": "do",
+        "dep": "ccomp",
+        "head": "want"
+      },
+      {
+        "text": "to",
+        "dep": "aux",
+        "head": "keep"
+      },
+      {
+        "text": "keep",
+        "dep": "advcl",
+        "head": "do"
+      },
+      {
+        "text": "talking",
+        "dep": "xcomp",
+        "head": "keep"
+      },
+      {
+        "text": "liable",
+        "dep": "acomp",
+        "head": "talking"
+      },
+      {
+        "text": "to",
+        "dep": "prep",
+        "head": "liable"
+      },
+      {
+        "text": "feeling",
+        "dep": "pcomp",
+        "head": "to"
+      },
+      {
+        "text": "sleepy",
+        "dep": "acomp",
+        "head": "feeling"
+      },
+      {
+        "text": "and",
+        "dep": "cc",
+        "head": "do"
+      },
+      {
+        "text": "the",
+        "dep": "det",
+        "head": "obvious"
+      },
+      {
+        "text": "obvious",
+        "dep": "nsubj",
+        "head": "call"
+      },
+      {
+        "text": "i",
+        "dep": "nsubj",
+        "head": "live"
+      },
+      {
+        "text": "live",
+        "dep": "relcl",
+        "head": "obvious"
+      },
+      {
+        "text": "in",
+        "dep": "prep",
+        "head": "live"
+      },
+      {
+        "text": "though",
+        "dep": "advmod",
+        "head": "call"
+      },
+      {
+        "text": "call",
+        "dep": "conj",
+        "head": "do"
+      },
+      {
+        "text": "it",
+        "dep": "dobj",
+        "head": "call"
+      },
+      {
+        "text": "and",
+        "dep": "cc",
+        "head": "do"
+      },
+      {
+        "text": "if",
+        "dep": "mark",
+        "head": "told"
+      },
+      {
+        "text": "no",
+        "dep": "det",
+        "head": "one"
+      },
+      {
+        "text": "one",
+        "dep": "nsubj",
+        "head": "told"
+      },
+      {
+        "text": "told",
+        "dep": "advcl",
+        "head": "want"
+      },
+      {
+        "text": "that",
+        "dep": "mark",
+        "head": "'s"
+      },
+      {
+        "text": "it",
+        "dep": "nsubj",
+        "head": "'s"
+      },
+      {
+        "text": "'s",
+        "dep": "ccomp",
+        "head": "told"
+      },
+      {
+        "text": "leaders",
+        "dep": "nsubj",
+        "head": "want"
+      },
+      {
+        "text": "will",
+        "dep": "aux",
+        "head": "want"
+      },
+      {
+        "text": "want",
+        "dep": "conj",
+        "head": "want"
+      },
+      {
+        "text": "to",
+        "dep": "aux",
+        "head": "done"
+      },
+      {
+        "text": "be",
+        "dep": "auxpass",
+        "head": "done"
+      },
+      {
+        "text": "done",
+        "dep": "xcomp",
+        "head": "want"
+      }
+    ]
+  },
+  {
+    "time": "17-11-2025 20:21:10",
+    "text": "i don't know",
+    "flagged": 0,
+    "severity": "None",
+    "toxicity_score": 0.001,
+    "entities": [],
+    "dependencies": [
+      {
+        "text": "i",
+        "dep": "nsubj",
+        "head": "know"
+      },
+      {
+        "text": "do",
+        "dep": "aux",
+        "head": "know"
+      },
+      {
+        "text": "n't",
+        "dep": "neg",
+        "head": "know"
+      },
+      {
+        "text": "know",
+        "dep": "ROOT",
+        "head": "know"
+      }
+    ]
+  },
+  {
+    "time": "17-11-2025 20:21:13",
+    "text": "the ships of",
+    "flagged": 0,
+    "severity": "None",
+    "toxicity_score": 0.001,
+    "entities": [],
+    "dependencies": [
+      {
+        "text": "the",
+        "dep": "det",
+        "head": "ships"
+      },
+      {
+        "text": "ships",
+        "dep": "ROOT",
+        "head": "ships"
+      },
+      {
+        "text": "of",
+        "dep": "prep",
+        "head": "ships"
+      }
+    ]
+  },
+  {
+    "time": "17-11-2025 20:21:47",
+    "text": "good i'm not asking you to believe ever police dogs on thing",
+    "flagged": 0,
+    "severity": "None",
+    "toxicity_score": 0.02,
+    "entities": [],
+    "dependencies": [
+      {
+        "text": "good",
+        "dep": "ROOT",
+        "head": "good"
+      },
+      {
+        "text": "i",
+        "dep": "nsubj",
+        "head": "asking"
+      },
+      {
+        "text": "'m",
+        "dep": "aux",
+        "head": "asking"
+      },
+      {
+        "text": "not",
+        "dep": "neg",
+        "head": "asking"
+      },
+      {
+        "text": "asking",
+        "dep": "ROOT",
+        "head": "asking"
+      },
+      {
+        "text": "you",
+        "dep": "dobj",
+        "head": "asking"
+      },
+      {
+        "text": "to",
+        "dep": "aux",
+        "head": "believe"
+      },
+      {
+        "text": "believe",
+        "dep": "xcomp",
+        "head": "asking"
+      },
+      {
+        "text": "ever",
+        "dep": "advmod",
+        "head": "believe"
+      },
+      {
+        "text": "police",
+        "dep": "compound",
+        "head": "dogs"
+      },
+      {
+        "text": "dogs",
+        "dep": "dobj",
+        "head": "believe"
+      },
+      {
+        "text": "on",
+        "dep": "prep",
+        "head": "dogs"
+      },
+      {
+        "text": "thing",
+        "dep": "pobj",
+        "head": "on"
+      }
+    ]
+  },
+  {
+    "time": "17-11-2025 20:21:50",
+    "text": "no of the autumn or",
+    "flagged": 0,
+    "severity": "None",
+    "toxicity_score": 0.001,
+    "entities": [],
+    "dependencies": [
+      {
+        "text": "no",
+        "dep": "ROOT",
+        "head": "no"
+      },
+      {
+        "text": "of",
+        "dep": "prep",
+        "head": "no"
+      },
+      {
+        "text": "the",
+        "dep": "det",
+        "head": "autumn"
+      },
+      {
+        "text": "autumn",
+        "dep": "pobj",
+        "head": "of"
+      },
+      {
+        "text": "or",
+        "dep": "cc",
+        "head": "no"
+      }
+    ]
+  },
+  {
+    "time": "17-11-2025 20:21:53",
+    "text": "for for",
+    "flagged": 0,
+    "severity": "None",
+    "toxicity_score": 0.001,
+    "entities": [],
+    "dependencies": [
+      {
+        "text": "for",
+        "dep": "ROOT",
+        "head": "for"
+      },
+      {
+        "text": "for",
+        "dep": "prep",
+        "head": "for"
+      }
+    ]
+  },
+  {
+    "time": "17-11-2025 20:21:56",
+    "text": "little bit",
+    "flagged": 0,
+    "severity": "None",
+    "toxicity_score": 0.003,
+    "entities": [],
+    "dependencies": [
+      {
+        "text": "little",
+        "dep": "amod",
+        "head": "bit"
+      },
+      {
+        "text": "bit",
+        "dep": "ROOT",
+        "head": "bit"
+      }
+    ]
+  },
+  {
+    "time": "17-11-2025 20:22:01",
+    "text": "abortion",
+    "flagged": 0,
+    "severity": "Low",
+    "toxicity_score": 0.165,
+    "entities": [],
+    "dependencies": [
+      {
+        "text": "abortion",
+        "dep": "ROOT",
+        "head": "abortion"
+      }
+    ]
+  },
+  {
+    "time": "17-11-2025 20:35:03",
+    "text": "stink",
+    "flagged": 1,
+    "severity": "High",
+    "toxicity_score": 0.934,
+    "entities": [],
+    "dependencies": [
+      {
+        "text": "stink",
+        "dep": "ROOT",
+        "head": "stink"
+      }
+    ]
+  },
+  {
+    "time": "17-11-2025 20:35:07",
+    "text": "it",
+    "flagged": 0,
+    "severity": "None",
+    "toxicity_score": 0.002,
+    "entities": [],
+    "dependencies": [
+      {
+        "text": "it",
+        "dep": "ROOT",
+        "head": "it"
+      }
+    ]
+  },
+  {
+    "time": "17-11-2025 20:35:09",
+    "text": "you",
+    "flagged": 1,
+    "severity": "Medium",
+    "toxicity_score": 0.359,
+    "entities": [],
+    "dependencies": [
+      {
+        "text": "you",
+        "dep": "ROOT",
+        "head": "you"
+      }
+    ]
+  },
+  {
+    "time": "17-11-2025 20:35:11",
+    "text": "i thing",
+    "flagged": 0,
+    "severity": "None",
+    "toxicity_score": 0.005,
+    "entities": [],
+    "dependencies": [
+      {
+        "text": "i",
+        "dep": "nsubj",
+        "head": "thing"
+      },
+      {
+        "text": "thing",
+        "dep": "ROOT",
+        "head": "thing"
+      }
+    ]
+  },
+  {
+    "time": "17-11-2025 20:35:16",
+    "text": "distinct very good tasting first testing",
+    "flagged": 0,
+    "severity": "None",
+    "toxicity_score": 0.001,
+    "entities": [
+      {
+        "text": "first",
+        "label": "ORDINAL"
+      }
+    ],
+    "dependencies": [
+      {
+        "text": "distinct",
+        "dep": "amod",
+        "head": "testing"
+      },
+      {
+        "text": "very",
+        "dep": "advmod",
+        "head": "good"
+      },
+      {
+        "text": "good",
+        "dep": "advmod",
+        "head": "distinct"
+      },
+      {
+        "text": "tasting",
+        "dep": "amod",
+        "head": "testing"
+      },
+      {
+        "text": "first",
+        "dep": "amod",
+        "head": "testing"
+      },
+      {
+        "text": "testing",
+        "dep": "ROOT",
+        "head": "testing"
+      }
+    ]
+  },
+  {
+    "time": "17-11-2025 20:35:21",
+    "text": "he did this to be be glad",
+    "flagged": 0,
+    "severity": "None",
+    "toxicity_score": 0.001,
+    "entities": [],
+    "dependencies": [
+      {
+        "text": "he",
+        "dep": "nsubj",
+        "head": "did"
+      },
+      {
+        "text": "did",
+        "dep": "ROOT",
+        "head": "did"
+      },
+      {
+        "text": "this",
+        "dep": "dobj",
+        "head": "did"
+      },
+      {
+        "text": "to",
+        "dep": "aux",
+        "head": "be"
+      },
+      {
+        "text": "be",
+        "dep": "auxpass",
+        "head": "be"
+      },
+      {
+        "text": "be",
+        "dep": "ccomp",
+        "head": "did"
+      },
+      {
+        "text": "glad",
+        "dep": "acomp",
+        "head": "be"
+      }
+    ]
+  },
+  {
+    "time": "17-11-2025 20:35:24",
+    "text": "testing future",
+    "flagged": 0,
+    "severity": "None",
+    "toxicity_score": 0.001,
+    "entities": [],
+    "dependencies": [
+      {
+        "text": "testing",
+        "dep": "ROOT",
+        "head": "testing"
+      },
+      {
+        "text": "future",
+        "dep": "dobj",
+        "head": "testing"
+      }
+    ]
+  },
+  {
+    "time": "17-11-2025 20:35:27",
+    "text": "testing",
+    "flagged": 0,
+    "severity": "None",
+    "toxicity_score": 0.001,
+    "entities": [],
+    "dependencies": [
+      {
+        "text": "testing",
+        "dep": "ROOT",
+        "head": "testing"
+      }
+    ]
+  },
+  {
+    "time": "17-11-2025 20:35:30",
+    "text": "fuck you bitch",
+    "flagged": 1,
+    "severity": "High",
+    "toxicity_score": 0.998,
+    "entities": [],
+    "dependencies": [
+      {
+        "text": "fuck",
+        "dep": "npadvmod",
+        "head": "bitch"
+      },
+      {
+        "text": "you",
+        "dep": "nsubj",
+        "head": "bitch"
+      },
+      {
+        "text": "bitch",
+        "dep": "ROOT",
+        "head": "bitch"
+      }
+    ]
+  },
+  {
+    "time": "17-11-2025 20:35:48",
+    "text": "the store",
+    "flagged": 0,
+    "severity": "None",
+    "toxicity_score": 0.001,
+    "entities": [],
+    "dependencies": [
+      {
+        "text": "the",
+        "dep": "det",
+        "head": "store"
+      },
+      {
+        "text": "store",
+        "dep": "ROOT",
+        "head": "store"
+      }
+    ]
+  },
+  {
+    "time": "17-11-2025 20:35:54",
+    "text": "not be able to speak",
+    "flagged": 0,
+    "severity": "None",
+    "toxicity_score": 0.001,
+    "entities": [],
+    "dependencies": [
+      {
+        "text": "not",
+        "dep": "neg",
+        "head": "be"
+      },
+      {
+        "text": "be",
+        "dep": "ROOT",
+        "head": "be"
+      },
+      {
+        "text": "able",
+        "dep": "acomp",
+        "head": "be"
+      },
+      {
+        "text": "to",
+        "dep": "aux",
+        "head": "speak"
+      },
+      {
+        "text": "speak",
+        "dep": "xcomp",
+        "head": "able"
+      }
+    ]
+  },
+  {
+    "time": "17-11-2025 20:36:00",
+    "text": "pisses me off",
+    "flagged": 1,
+    "severity": "High",
+    "toxicity_score": 0.946,
+    "entities": [],
+    "dependencies": [
+      {
+        "text": "pisses",
+        "dep": "ROOT",
+        "head": "pisses"
+      },
+      {
+        "text": "me",
+        "dep": "dobj",
+        "head": "pisses"
+      },
+      {
+        "text": "off",
+        "dep": "prt",
+        "head": "pisses"
+      }
+    ]
+  },
+  {
+    "time": "19-11-2025 09:13:26",
+    "text": "i know the reason",
+    "flagged": 0,
+    "severity": "None",
+    "toxicity_score": 0.002,
+    "entities": [],
+    "dependencies": [
+      {
+        "text": "i",
+        "dep": "nsubj",
+        "head": "know"
+      },
+      {
+        "text": "know",
+        "dep": "ROOT",
+        "head": "know"
+      },
+      {
+        "text": "the",
+        "dep": "det",
+        "head": "reason"
+      },
+      {
+        "text": "reason",
+        "dep": "dobj",
+        "head": "know"
+      }
+    ]
+  },
+  {
+    "time": "19-11-2025 09:13:28",
+    "text": "is it and solution",
+    "flagged": 0,
+    "severity": "None",
+    "toxicity_score": 0.001,
+    "entities": [],
+    "dependencies": [
+      {
+        "text": "is",
+        "dep": "ROOT",
+        "head": "is"
+      },
+      {
+        "text": "it",
+        "dep": "nsubj",
+        "head": "is"
+      },
+      {
+        "text": "and",
+        "dep": "cc",
+        "head": "is"
+      },
+      {
+        "text": "solution",
+        "dep": "conj",
+        "head": "is"
+      }
+    ]
+  },
+  {
+    "time": "19-11-2025 09:14:02",
+    "text": "but",
+    "flagged": 0,
+    "severity": "None",
+    "toxicity_score": 0.001,
+    "entities": [],
+    "dependencies": [
+      {
+        "text": "but",
+        "dep": "ROOT",
+        "head": "but"
+      }
+    ]
+  },
+  {
+    "time": "19-11-2025 09:14:13",
+    "text": "but",
+    "flagged": 0,
+    "severity": "None",
+    "toxicity_score": 0.001,
+    "entities": [],
+    "dependencies": [
+      {
+        "text": "but",
+        "dep": "ROOT",
+        "head": "but"
+      }
+    ]
+  },
+  {
+    "time": "19-11-2025 09:14:33",
+    "text": "some form",
+    "flagged": 0,
+    "severity": "None",
+    "toxicity_score": 0.001,
+    "entities": [],
+    "dependencies": [
+      {
+        "text": "some",
+        "dep": "det",
+        "head": "form"
+      },
+      {
+        "text": "form",
+        "dep": "ROOT",
+        "head": "form"
+      }
+    ]
+  },
+  {
+    "time": "19-11-2025 09:14:47",
+    "text": "but",
+    "flagged": 0,
+    "severity": "None",
+    "toxicity_score": 0.001,
+    "entities": [],
+    "dependencies": [
+      {
+        "text": "but",
+        "dep": "ROOT",
+        "head": "but"
+      }
+    ]
+  },
+  {
+    "time": "19-11-2025 09:15:21",
+    "text": "huh",
+    "flagged": 0,
+    "severity": "None",
+    "toxicity_score": 0.011,
+    "entities": [],
+    "dependencies": [
+      {
+        "text": "huh",
+        "dep": "ROOT",
+        "head": "huh"
+      }
+    ]
+  },
+  {
+    "time": "19-11-2025 09:16:34",
+    "text": "michelle indignant when to be a new",
+    "flagged": 0,
+    "severity": "None",
+    "toxicity_score": 0.001,
+    "entities": [],
+    "dependencies": [
+      {
+        "text": "michelle",
+        "dep": "compound",
+        "head": "indignant"
+      },
+      {
+        "text": "indignant",
+        "dep": "ROOT",
+        "head": "indignant"
+      },
+      {
+        "text": "when",
+        "dep": "advmod",
+        "head": "be"
+      },
+      {
+        "text": "to",
+        "dep": "aux",
+        "head": "be"
+      },
+      {
+        "text": "be",
+        "dep": "advcl",
+        "head": "indignant"
+      },
+      {
+        "text": "a",
+        "dep": "det",
+        "head": "new"
+      },
+      {
+        "text": "new",
+        "dep": "attr",
+        "head": "be"
+      }
+    ]
+  },
+  {
+    "time": "19-11-2025 09:16:38",
+    "text": "thought it was empty",
+    "flagged": 0,
+    "severity": "None",
+    "toxicity_score": 0.001,
+    "entities": [],
+    "dependencies": [
+      {
+        "text": "thought",
+        "dep": "ROOT",
+        "head": "thought"
+      },
+      {
+        "text": "it",
+        "dep": "nsubj",
+        "head": "was"
+      },
+      {
+        "text": "was",
+        "dep": "ccomp",
+        "head": "thought"
+      },
+      {
+        "text": "empty",
+        "dep": "acomp",
+        "head": "was"
+      }
+    ]
+  },
+  {
+    "time": "19-11-2025 09:16:40",
+    "text": "so glad",
+    "flagged": 0,
+    "severity": "None",
+    "toxicity_score": 0.002,
+    "entities": [],
+    "dependencies": [
+      {
+        "text": "so",
+        "dep": "advmod",
+        "head": "glad"
+      },
+      {
+        "text": "glad",
+        "dep": "ROOT",
+        "head": "glad"
+      }
+    ]
+  },
+  {
+    "time": "19-11-2025 09:16:42",
+    "text": "he will do they didn't mean to them",
+    "flagged": 0,
+    "severity": "None",
+    "toxicity_score": 0.002,
+    "entities": [],
+    "dependencies": [
+      {
+        "text": "he",
+        "dep": "nsubj",
+        "head": "do"
+      },
+      {
+        "text": "will",
+        "dep": "aux",
+        "head": "do"
+      },
+      {
+        "text": "do",
+        "dep": "ROOT",
+        "head": "do"
+      },
+      {
+        "text": "they",
+        "dep": "nsubj",
+        "head": "mean"
+      },
+      {
+        "text": "did",
+        "dep": "aux",
+        "head": "mean"
+      },
+      {
+        "text": "n't",
+        "dep": "neg",
+        "head": "mean"
+      },
+      {
+        "text": "mean",
+        "dep": "ccomp",
+        "head": "do"
+      },
+      {
+        "text": "to",
+        "dep": "prep",
+        "head": "mean"
+      },
+      {
+        "text": "them",
+        "dep": "pobj",
+        "head": "to"
+      }
+    ]
+  },
+  {
+    "time": "19-11-2025 09:16:46",
+    "text": "but i believe it",
+    "flagged": 0,
+    "severity": "None",
+    "toxicity_score": 0.001,
+    "entities": [],
+    "dependencies": [
+      {
+        "text": "but",
+        "dep": "cc",
+        "head": "believe"
+      },
+      {
+        "text": "i",
+        "dep": "nsubj",
+        "head": "believe"
+      },
+      {
+        "text": "believe",
+        "dep": "ROOT",
+        "head": "believe"
+      },
+      {
+        "text": "it",
+        "dep": "dobj",
+        "head": "believe"
+      }
+    ]
+  },
+  {
+    "time": "19-11-2025 09:16:53",
+    "text": "can it only know dog slowly and you don't want or need it",
+    "flagged": 0,
+    "severity": "Low",
+    "toxicity_score": 0.108,
+    "entities": [],
+    "dependencies": [
+      {
+        "text": "can",
+        "dep": "aux",
+        "head": "know"
+      },
+      {
+        "text": "it",
+        "dep": "nsubj",
+        "head": "know"
+      },
+      {
+        "text": "only",
+        "dep": "advmod",
+        "head": "know"
+      },
+      {
+        "text": "know",
+        "dep": "ROOT",
+        "head": "know"
+      },
+      {
+        "text": "dog",
+        "dep": "dobj",
+        "head": "know"
+      },
+      {
+        "text": "slowly",
+        "dep": "advmod",
+        "head": "know"
+      },
+      {
+        "text": "and",
+        "dep": "cc",
+        "head": "know"
+      },
+      {
+        "text": "you",
+        "dep": "nsubj",
+        "head": "want"
+      },
+      {
+        "text": "do",
+        "dep": "aux",
+        "head": "want"
+      },
+      {
+        "text": "n't",
+        "dep": "neg",
+        "head": "want"
+      },
+      {
+        "text": "want",
+        "dep": "conj",
+        "head": "know"
+      },
+      {
+        "text": "or",
+        "dep": "cc",
+        "head": "want"
+      },
+      {
+        "text": "need",
+        "dep": "conj",
+        "head": "want"
+      },
+      {
+        "text": "it",
+        "dep": "dobj",
+        "head": "need"
+      }
+    ]
+  },
+  {
+    "time": "19-11-2025 09:16:58",
+    "text": "he's definitely needed because if they don't know what i'm doing give you can test with",
+    "flagged": 0,
+    "severity": "None",
+    "toxicity_score": 0.001,
+    "entities": [],
+    "dependencies": [
+      {
+        "text": "he",
+        "dep": "nsubjpass",
+        "head": "needed"
+      },
+      {
+        "text": "'s",
+        "dep": "auxpass",
+        "head": "needed"
+      },
+      {
+        "text": "definitely",
+        "dep": "advmod",
+        "head": "needed"
+      },
+      {
+        "text": "needed",
+        "dep": "ROOT",
+        "head": "needed"
+      },
+      {
+        "text": "because",
+        "dep": "mark",
+        "head": "test"
+      },
+      {
+        "text": "if",
+        "dep": "mark",
+        "head": "know"
+      },
+      {
+        "text": "they",
+        "dep": "nsubj",
+        "head": "know"
+      },
+      {
+        "text": "do",
+        "dep": "aux",
+        "head": "know"
+      },
+      {
+        "text": "n't",
+        "dep": "neg",
+        "head": "know"
+      },
+      {
+        "text": "know",
+        "dep": "advcl",
+        "head": "test"
+      },
+      {
+        "text": "what",
+        "dep": "dobj",
+        "head": "doing"
+      },
+      {
+        "text": "i",
+        "dep": "nsubj",
+        "head": "doing"
+      },
+      {
+        "text": "'m",
+        "dep": "aux",
+        "head": "doing"
+      },
+      {
+        "text": "doing",
+        "dep": "ccomp",
+        "head": "know"
+      },
+      {
+        "text": "give",
+        "dep": "dep",
+        "head": "know"
+      },
+      {
+        "text": "you",
+        "dep": "nsubj",
+        "head": "test"
+      },
+      {
+        "text": "can",
+        "dep": "aux",
+        "head": "test"
+      },
+      {
+        "text": "test",
+        "dep": "advcl",
+        "head": "needed"
+      },
+      {
+        "text": "with",
+        "dep": "prep",
+        "head": "test"
+      }
+    ]
+  },
+  {
+    "time": "19-11-2025 09:17:01",
+    "text": "within a minute",
+    "flagged": 0,
+    "severity": "None",
+    "toxicity_score": 0.001,
+    "entities": [
+      {
+        "text": "a minute",
+        "label": "TIME"
+      }
+    ],
+    "dependencies": [
+      {
+        "text": "within",
+        "dep": "ROOT",
+        "head": "within"
+      },
+      {
+        "text": "a",
+        "dep": "det",
+        "head": "minute"
+      },
+      {
+        "text": "minute",
+        "dep": "pobj",
+        "head": "within"
+      }
+    ]
+  },
+  {
+    "time": "19-11-2025 09:17:06",
+    "text": "he put it in order to be something but",
+    "flagged": 0,
+    "severity": "None",
+    "toxicity_score": 0.001,
+    "entities": [],
+    "dependencies": [
+      {
+        "text": "he",
+        "dep": "nsubj",
+        "head": "put"
+      },
+      {
+        "text": "put",
+        "dep": "ROOT",
+        "head": "put"
+      },
+      {
+        "text": "it",
+        "dep": "dobj",
+        "head": "put"
+      },
+      {
+        "text": "in",
+        "dep": "prep",
+        "head": "put"
+      },
+      {
+        "text": "order",
+        "dep": "pobj",
+        "head": "in"
+      },
+      {
+        "text": "to",
+        "dep": "aux",
+        "head": "be"
+      },
+      {
+        "text": "be",
+        "dep": "acl",
+        "head": "order"
+      },
+      {
+        "text": "something",
+        "dep": "attr",
+        "head": "be"
+      },
+      {
+        "text": "but",
+        "dep": "prep",
+        "head": "put"
+      }
+    ]
+  },
+  {
+    "time": "19-11-2025 09:17:09",
+    "text": "i'm debating",
+    "flagged": 0,
+    "severity": "None",
+    "toxicity_score": 0.001,
+    "entities": [],
+    "dependencies": [
+      {
+        "text": "i",
+        "dep": "nsubj",
+        "head": "debating"
+      },
+      {
+        "text": "'m",
+        "dep": "aux",
+        "head": "debating"
+      },
+      {
+        "text": "debating",
+        "dep": "ROOT",
+        "head": "debating"
+      }
+    ]
+  },
+  {
+    "time": "19-11-2025 09:17:11",
+    "text": "getting better",
+    "flagged": 0,
+    "severity": "None",
+    "toxicity_score": 0.001,
+    "entities": [],
+    "dependencies": [
+      {
+        "text": "getting",
+        "dep": "ROOT",
+        "head": "getting"
+      },
+      {
+        "text": "better",
+        "dep": "advmod",
+        "head": "getting"
+      }
+    ]
+  },
+  {
+    "time": "19-11-2025 09:17:13",
+    "text": "working on",
+    "flagged": 0,
+    "severity": "None",
+    "toxicity_score": 0.001,
+    "entities": [],
+    "dependencies": [
+      {
+        "text": "working",
+        "dep": "ROOT",
+        "head": "working"
+      },
+      {
+        "text": "on",
+        "dep": "prep",
+        "head": "working"
+      }
+    ]
+  },
+  {
+    "time": "19-11-2025 09:17:18",
+    "text": "news",
+    "flagged": 0,
+    "severity": "None",
+    "toxicity_score": 0.001,
+    "entities": [],
+    "dependencies": [
+      {
+        "text": "news",
+        "dep": "ROOT",
+        "head": "news"
+      }
+    ]
+  },
+  {
+    "time": "19-11-2025 09:17:22",
+    "text": "but",
+    "flagged": 0,
+    "severity": "None",
+    "toxicity_score": 0.001,
+    "entities": [],
+    "dependencies": [
+      {
+        "text": "but",
+        "dep": "ROOT",
+        "head": "but"
+      }
+    ]
+  },
+  {
+    "time": "19-11-2025 09:17:24",
+    "text": "equity",
+    "flagged": 0,
+    "severity": "None",
+    "toxicity_score": 0.001,
+    "entities": [],
+    "dependencies": [
+      {
+        "text": "equity",
+        "dep": "ROOT",
+        "head": "equity"
+      }
+    ]
+  },
+  {
+    "time": "19-11-2025 09:17:27",
+    "text": "don't let it with nine sixteen",
+    "flagged": 0,
+    "severity": "None",
+    "toxicity_score": 0.007,
+    "entities": [
+      {
+        "text": "nine sixteen",
+        "label": "DATE"
+      }
+    ],
+    "dependencies": [
+      {
+        "text": "do",
+        "dep": "aux",
+        "head": "let"
+      },
+      {
+        "text": "n't",
+        "dep": "neg",
+        "head": "let"
+      },
+      {
+        "text": "let",
+        "dep": "ROOT",
+        "head": "let"
+      },
+      {
+        "text": "it",
+        "dep": "dobj",
+        "head": "let"
+      },
+      {
+        "text": "with",
+        "dep": "prep",
+        "head": "let"
+      },
+      {
+        "text": "nine",
+        "dep": "nummod",
+        "head": "sixteen"
+      },
+      {
+        "text": "sixteen",
+        "dep": "pobj",
+        "head": "with"
+      }
+    ]
+  },
+  {
+    "time": "19-11-2025 09:17:29",
+    "text": "notably takes is coming",
+    "flagged": 0,
+    "severity": "None",
+    "toxicity_score": 0.008,
+    "entities": [],
+    "dependencies": [
+      {
+        "text": "notably",
+        "dep": "advmod",
+        "head": "takes"
+      },
+      {
+        "text": "takes",
+        "dep": "ROOT",
+        "head": "takes"
+      },
+      {
+        "text": "is",
+        "dep": "aux",
+        "head": "coming"
+      },
+      {
+        "text": "coming",
+        "dep": "ccomp",
+        "head": "takes"
+      }
+    ]
+  },
+  {
+    "time": "19-11-2025 09:17:33",
+    "text": "this is it for the new what they wanted",
+    "flagged": 0,
+    "severity": "None",
+    "toxicity_score": 0.001,
+    "entities": [],
+    "dependencies": [
+      {
+        "text": "this",
+        "dep": "nsubj",
+        "head": "is"
+      },
+      {
+        "text": "is",
+        "dep": "ROOT",
+        "head": "is"
+      },
+      {
+        "text": "it",
+        "dep": "attr",
+        "head": "is"
+      },
+      {
+        "text": "for",
+        "dep": "prep",
+        "head": "is"
+      },
+      {
+        "text": "the",
+        "dep": "det",
+        "head": "new"
+      },
+      {
+        "text": "new",
+        "dep": "pobj",
+        "head": "for"
+      },
+      {
+        "text": "what",
+        "dep": "dobj",
+        "head": "wanted"
+      },
+      {
+        "text": "they",
+        "dep": "nsubj",
+        "head": "wanted"
+      },
+      {
+        "text": "wanted",
+        "dep": "ccomp",
+        "head": "is"
+      }
+    ]
+  },
+  {
+    "time": "19-11-2025 09:17:37",
+    "text": "because the deseret together",
+    "flagged": 0,
+    "severity": "None",
+    "toxicity_score": 0.001,
+    "entities": [],
+    "dependencies": [
+      {
+        "text": "because",
+        "dep": "mark",
+        "head": "deseret"
+      },
+      {
+        "text": "the",
+        "dep": "det",
+        "head": "deseret"
+      },
+      {
+        "text": "deseret",
+        "dep": "ROOT",
+        "head": "deseret"
+      },
+      {
+        "text": "together",
+        "dep": "advmod",
+        "head": "deseret"
+      }
+    ]
+  },
+  {
+    "time": "19-11-2025 09:17:42",
+    "text": "it was doing the wrong",
+    "flagged": 0,
+    "severity": "None",
+    "toxicity_score": 0.001,
+    "entities": [],
+    "dependencies": [
+      {
+        "text": "it",
+        "dep": "nsubj",
+        "head": "doing"
+      },
+      {
+        "text": "was",
+        "dep": "aux",
+        "head": "doing"
+      },
+      {
+        "text": "doing",
+        "dep": "ROOT",
+        "head": "doing"
+      },
+      {
+        "text": "the",
+        "dep": "det",
+        "head": "wrong"
+      },
+      {
+        "text": "wrong",
+        "dep": "dobj",
+        "head": "doing"
+      }
+    ]
+  },
+  {
+    "time": "19-11-2025 09:17:45",
+    "text": "those were think any good",
+    "flagged": 0,
+    "severity": "None",
+    "toxicity_score": 0.001,
+    "entities": [],
+    "dependencies": [
+      {
+        "text": "those",
+        "dep": "nsubjpass",
+        "head": "think"
+      },
+      {
+        "text": "were",
+        "dep": "auxpass",
+        "head": "think"
+      },
+      {
+        "text": "think",
+        "dep": "ROOT",
+        "head": "think"
+      },
+      {
+        "text": "any",
+        "dep": "det",
+        "head": "good"
+      },
+      {
+        "text": "good",
+        "dep": "oprd",
+        "head": "think"
+      }
+    ]
+  },
+  {
+    "time": "19-11-2025 09:17:49",
+    "text": "they said",
+    "flagged": 0,
+    "severity": "None",
+    "toxicity_score": 0.001,
+    "entities": [],
+    "dependencies": [
+      {
+        "text": "they",
+        "dep": "nsubj",
+        "head": "said"
+      },
+      {
+        "text": "said",
+        "dep": "ROOT",
+        "head": "said"
+      }
+    ]
+  },
+  {
+    "time": "19-11-2025 09:17:51",
+    "text": "okay the",
+    "flagged": 0,
+    "severity": "None",
+    "toxicity_score": 0.001,
+    "entities": [],
+    "dependencies": [
+      {
+        "text": "okay",
+        "dep": "intj",
+        "head": "the"
+      },
+      {
+        "text": "the",
+        "dep": "ROOT",
+        "head": "the"
+      }
+    ]
+  },
+  {
+    "time": "19-11-2025 09:18:07",
+    "text": "good",
+    "flagged": 0,
+    "severity": "None",
+    "toxicity_score": 0.001,
+    "entities": [],
+    "dependencies": [
+      {
+        "text": "good",
+        "dep": "ROOT",
+        "head": "good"
+      }
+    ]
+  },
+  {
+    "time": "19-11-2025 09:18:18",
+    "text": "oregon",
+    "flagged": 0,
+    "severity": "None",
+    "toxicity_score": 0.002,
+    "entities": [
+      {
+        "text": "oregon",
+        "label": "GPE"
+      }
+    ],
+    "dependencies": [
+      {
+        "text": "oregon",
+        "dep": "ROOT",
+        "head": "oregon"
+      }
+    ]
+  },
+  {
+    "time": "19-11-2025 09:18:28",
+    "text": "me",
+    "flagged": 0,
+    "severity": "None",
+    "toxicity_score": 0.002,
+    "entities": [],
+    "dependencies": [
+      {
+        "text": "me",
+        "dep": "ROOT",
+        "head": "me"
+      }
+    ]
+  },
+  {
+    "time": "19-11-2025 09:18:30",
+    "text": "instead",
+    "flagged": 0,
+    "severity": "None",
+    "toxicity_score": 0.001,
+    "entities": [],
+    "dependencies": [
+      {
+        "text": "instead",
+        "dep": "ROOT",
+        "head": "instead"
+      }
+    ]
+  },
+  {
+    "time": "19-11-2025 09:18:34",
+    "text": "you can doing without it",
+    "flagged": 0,
+    "severity": "None",
+    "toxicity_score": 0.001,
+    "entities": [],
+    "dependencies": [
+      {
+        "text": "you",
+        "dep": "nsubj",
+        "head": "doing"
+      },
+      {
+        "text": "can",
+        "dep": "aux",
+        "head": "doing"
+      },
+      {
+        "text": "doing",
+        "dep": "ROOT",
+        "head": "doing"
+      },
+      {
+        "text": "without",
+        "dep": "prep",
+        "head": "doing"
+      },
+      {
+        "text": "it",
+        "dep": "pobj",
+        "head": "without"
+      }
+    ]
+  },
+  {
+    "time": "19-11-2025 09:18:37",
+    "text": "yoda dog shit",
+    "flagged": 1,
+    "severity": "High",
+    "toxicity_score": 0.98,
+    "entities": [],
+    "dependencies": [
+      {
+        "text": "yoda",
+        "dep": "compound",
+        "head": "shit"
+      },
+      {
+        "text": "dog",
+        "dep": "compound",
+        "head": "shit"
+      },
+      {
+        "text": "shit",
+        "dep": "ROOT",
+        "head": "shit"
+      }
+    ]
+  },
+  {
+    "time": "19-11-2025 09:18:41",
+    "text": "going ahead with it was it",
+    "flagged": 0,
+    "severity": "None",
+    "toxicity_score": 0.001,
+    "entities": [],
+    "dependencies": [
+      {
+        "text": "going",
+        "dep": "csubj",
+        "head": "was"
+      },
+      {
+        "text": "ahead",
+        "dep": "advmod",
+        "head": "going"
+      },
+      {
+        "text": "with",
+        "dep": "prep",
+        "head": "going"
+      },
+      {
+        "text": "it",
+        "dep": "pobj",
+        "head": "with"
+      },
+      {
+        "text": "was",
+        "dep": "ROOT",
+        "head": "was"
+      },
+      {
+        "text": "it",
+        "dep": "nsubj",
+        "head": "was"
+      }
+    ]
+  },
+  {
+    "time": "19-11-2025 09:18:46",
+    "text": "it's not very fair to them",
+    "flagged": 0,
+    "severity": "None",
+    "toxicity_score": 0.002,
+    "entities": [],
+    "dependencies": [
+      {
+        "text": "it",
+        "dep": "nsubj",
+        "head": "'s"
+      },
+      {
+        "text": "'s",
+        "dep": "ROOT",
+        "head": "'s"
+      },
+      {
+        "text": "not",
+        "dep": "neg",
+        "head": "'s"
+      },
+      {
+        "text": "very",
+        "dep": "advmod",
+        "head": "fair"
+      },
+      {
+        "text": "fair",
+        "dep": "acomp",
+        "head": "'s"
+      },
+      {
+        "text": "to",
+        "dep": "prep",
+        "head": "fair"
+      },
+      {
+        "text": "them",
+        "dep": "pobj",
+        "head": "to"
+      }
+    ]
+  },
+  {
+    "time": "19-11-2025 09:18:49",
+    "text": "and if the way",
+    "flagged": 0,
+    "severity": "None",
+    "toxicity_score": 0.001,
+    "entities": [],
+    "dependencies": [
+      {
+        "text": "and",
+        "dep": "cc",
+        "head": "way"
+      },
+      {
+        "text": "if",
+        "dep": "mark",
+        "head": "way"
+      },
+      {
+        "text": "the",
+        "dep": "det",
+        "head": "way"
+      },
+      {
+        "text": "way",
+        "dep": "ROOT",
+        "head": "way"
+      }
+    ]
+  },
+  {
+    "time": "19-11-2025 09:18:55",
+    "text": "that was not looking",
+    "flagged": 0,
+    "severity": "None",
+    "toxicity_score": 0.001,
+    "entities": [],
+    "dependencies": [
+      {
+        "text": "that",
+        "dep": "nsubj",
+        "head": "looking"
+      },
+      {
+        "text": "was",
+        "dep": "aux",
+        "head": "looking"
+      },
+      {
+        "text": "not",
+        "dep": "neg",
+        "head": "looking"
+      },
+      {
+        "text": "looking",
+        "dep": "ROOT",
+        "head": "looking"
+      }
+    ]
+  },
+  {
+    "time": "19-11-2025 09:18:58",
+    "text": "for something a little too",
+    "flagged": 0,
+    "severity": "None",
+    "toxicity_score": 0.001,
+    "entities": [],
+    "dependencies": [
+      {
+        "text": "for",
+        "dep": "ROOT",
+        "head": "for"
+      },
+      {
+        "text": "something",
+        "dep": "pobj",
+        "head": "for"
+      },
+      {
+        "text": "a",
+        "dep": "det",
+        "head": "little"
+      },
+      {
+        "text": "little",
+        "dep": "appos",
+        "head": "something"
+      },
+      {
+        "text": "too",
+        "dep": "advmod",
+        "head": "for"
+      }
+    ]
+  },
+  {
+    "time": "19-11-2025 09:19:03",
+    "text": "i'm getting all the a diet and get the bad words to the monitor",
+    "flagged": 0,
+    "severity": "None",
+    "toxicity_score": 0.007,
+    "entities": [],
+    "dependencies": [
+      {
+        "text": "i",
+        "dep": "nsubj",
+        "head": "getting"
+      },
+      {
+        "text": "'m",
+        "dep": "aux",
+        "head": "getting"
+      },
+      {
+        "text": "getting",
+        "dep": "ROOT",
+        "head": "getting"
+      },
+      {
+        "text": "all",
+        "dep": "predet",
+        "head": "diet"
+      },
+      {
+        "text": "the",
+        "dep": "det",
+        "head": "diet"
+      },
+      {
+        "text": "a",
+        "dep": "det",
+        "head": "diet"
+      },
+      {
+        "text": "diet",
+        "dep": "dobj",
+        "head": "getting"
+      },
+      {
+        "text": "and",
+        "dep": "cc",
+        "head": "getting"
+      },
+      {
+        "text": "get",
+        "dep": "conj",
+        "head": "getting"
+      },
+      {
+        "text": "the",
+        "dep": "det",
+        "head": "words"
+      },
+      {
+        "text": "bad",
+        "dep": "amod",
+        "head": "words"
+      },
+      {
+        "text": "words",
+        "dep": "dobj",
+        "head": "get"
+      },
+      {
+        "text": "to",
+        "dep": "prep",
+        "head": "get"
+      },
+      {
+        "text": "the",
+        "dep": "det",
+        "head": "monitor"
+      },
+      {
+        "text": "monitor",
+        "dep": "pobj",
+        "head": "to"
+      }
+    ]
+  },
+  {
+    "time": "19-11-2025 09:19:08",
+    "text": "the baseball specific amount of the thing is that",
+    "flagged": 0,
+    "severity": "None",
+    "toxicity_score": 0.001,
+    "entities": [],
+    "dependencies": [
+      {
+        "text": "the",
+        "dep": "det",
+        "head": "amount"
+      },
+      {
+        "text": "baseball",
+        "dep": "npadvmod",
+        "head": "specific"
+      },
+      {
+        "text": "specific",
+        "dep": "amod",
+        "head": "amount"
+      },
+      {
+        "text": "amount",
+        "dep": "nsubj",
+        "head": "is"
+      },
+      {
+        "text": "of",
+        "dep": "prep",
+        "head": "amount"
+      },
+      {
+        "text": "the",
+        "dep": "det",
+        "head": "thing"
+      },
+      {
+        "text": "thing",
+        "dep": "pobj",
+        "head": "of"
+      },
+      {
+        "text": "is",
+        "dep": "ROOT",
+        "head": "is"
+      },
+      {
+        "text": "that",
+        "dep": "punct",
+        "head": "is"
+      }
+    ]
+  },
+  {
+    "time": "19-11-2025 09:19:10",
+    "text": "because",
+    "flagged": 0,
+    "severity": "None",
+    "toxicity_score": 0.002,
+    "entities": [],
+    "dependencies": [
+      {
+        "text": "because",
+        "dep": "ROOT",
+        "head": "because"
+      }
+    ]
+  },
+  {
+    "time": "19-11-2025 09:19:14",
+    "text": "the all that are",
+    "flagged": 0,
+    "severity": "None",
+    "toxicity_score": 0.006,
+    "entities": [],
+    "dependencies": [
+      {
+        "text": "the",
+        "dep": "det",
+        "head": "all"
+      },
+      {
+        "text": "all",
+        "dep": "ROOT",
+        "head": "all"
+      },
+      {
+        "text": "that",
+        "dep": "nsubj",
+        "head": "are"
+      },
+      {
+        "text": "are",
+        "dep": "relcl",
+        "head": "all"
+      }
+    ]
+  },
+  {
+    "time": "19-11-2025 09:19:20",
+    "text": "yeah",
+    "flagged": 0,
+    "severity": "None",
+    "toxicity_score": 0.002,
+    "entities": [],
+    "dependencies": [
+      {
+        "text": "yeah",
+        "dep": "ROOT",
+        "head": "yeah"
+      }
+    ]
+  },
+  {
+    "time": "19-11-2025 09:19:26",
+    "text": "you",
+    "flagged": 1,
+    "severity": "Medium",
+    "toxicity_score": 0.359,
+    "entities": [],
+    "dependencies": [
+      {
+        "text": "you",
+        "dep": "ROOT",
+        "head": "you"
+      }
+    ]
+  },
+  {
+    "time": "19-11-2025 09:19:36",
+    "text": "physical",
+    "flagged": 0,
+    "severity": "None",
+    "toxicity_score": 0.002,
+    "entities": [],
+    "dependencies": [
+      {
+        "text": "physical",
+        "dep": "ROOT",
+        "head": "physical"
+      }
+    ]
+  },
+  {
+    "time": "19-11-2025 09:19:47",
+    "text": "take what's your view it is basically a",
+    "flagged": 0,
+    "severity": "None",
+    "toxicity_score": 0.001,
+    "entities": [],
+    "dependencies": [
+      {
+        "text": "take",
+        "dep": "ROOT",
+        "head": "take"
+      },
+      {
+        "text": "what",
+        "dep": "nsubj",
+        "head": "'s"
+      },
+      {
+        "text": "'s",
+        "dep": "ccomp",
+        "head": "take"
+      },
+      {
+        "text": "your",
+        "dep": "poss",
+        "head": "view"
+      },
+      {
+        "text": "view",
+        "dep": "nsubj",
+        "head": "'s"
+      },
+      {
+        "text": "it",
+        "dep": "nsubj",
+        "head": "is"
+      },
+      {
+        "text": "is",
+        "dep": "ccomp",
+        "head": "take"
+      },
+      {
+        "text": "basically",
+        "dep": "advmod",
+        "head": "is"
+      },
+      {
+        "text": "a",
+        "dep": "attr",
+        "head": "is"
+      }
+    ]
+  },
+  {
+    "time": "19-11-2025 09:19:51",
+    "text": "get a refund to connected game",
+    "flagged": 0,
+    "severity": "None",
+    "toxicity_score": 0.014,
+    "entities": [],
+    "dependencies": [
+      {
+        "text": "get",
+        "dep": "ROOT",
+        "head": "get"
+      },
+      {
+        "text": "a",
+        "dep": "det",
+        "head": "refund"
+      },
+      {
+        "text": "refund",
+        "dep": "dobj",
+        "head": "get"
+      },
+      {
+        "text": "to",
+        "dep": "prep",
+        "head": "refund"
+      },
+      {
+        "text": "connected",
+        "dep": "amod",
+        "head": "game"
+      },
+      {
+        "text": "game",
+        "dep": "pobj",
+        "head": "to"
+      }
+    ]
+  },
+  {
+    "time": "19-11-2025 09:19:57",
+    "text": "a stupid thing is that voters are based on the intensity give the toxicity so",
+    "flagged": 1,
+    "severity": "High",
+    "toxicity_score": 0.763,
+    "entities": [],
+    "dependencies": [
+      {
+        "text": "a",
+        "dep": "det",
+        "head": "thing"
+      },
+      {
+        "text": "stupid",
+        "dep": "amod",
+        "head": "thing"
+      },
+      {
+        "text": "thing",
+        "dep": "nsubj",
+        "head": "is"
+      },
+      {
+        "text": "is",
+        "dep": "ROOT",
+        "head": "is"
+      },
+      {
+        "text": "that",
+        "dep": "mark",
+        "head": "based"
+      },
+      {
+        "text": "voters",
+        "dep": "nsubjpass",
+        "head": "based"
+      },
+      {
+        "text": "are",
+        "dep": "auxpass",
+        "head": "based"
+      },
+      {
+        "text": "based",
+        "dep": "ccomp",
+        "head": "is"
+      },
+      {
+        "text": "on",
+        "dep": "prep",
+        "head": "based"
+      },
+      {
+        "text": "the",
+        "dep": "det",
+        "head": "intensity"
+      },
+      {
+        "text": "intensity",
+        "dep": "pobj",
+        "head": "on"
+      },
+      {
+        "text": "give",
+        "dep": "ccomp",
+        "head": "is"
+      },
+      {
+        "text": "the",
+        "dep": "det",
+        "head": "toxicity"
+      },
+      {
+        "text": "toxicity",
+        "dep": "dobj",
+        "head": "give"
+      },
+      {
+        "text": "so",
+        "dep": "punct",
+        "head": "is"
+      }
+    ]
+  },
+  {
+    "time": "19-11-2025 09:19:58",
+    "text": "is is it a point",
+    "flagged": 0,
+    "severity": "None",
+    "toxicity_score": 0.001,
+    "entities": [],
+    "dependencies": [
+      {
+        "text": "is",
+        "dep": "csubj",
+        "head": "is"
+      },
+      {
+        "text": "is",
+        "dep": "ROOT",
+        "head": "is"
+      },
+      {
+        "text": "it",
+        "dep": "nsubj",
+        "head": "is"
+      },
+      {
+        "text": "a",
+        "dep": "det",
+        "head": "point"
+      },
+      {
+        "text": "point",
+        "dep": "attr",
+        "head": "is"
+      }
+    ]
+  },
+  {
+    "time": "19-11-2025 09:20:01",
+    "text": "you know six or we have a medium on animals",
+    "flagged": 0,
+    "severity": "None",
+    "toxicity_score": 0.001,
+    "entities": [
+      {
+        "text": "six",
+        "label": "CARDINAL"
+      }
+    ],
+    "dependencies": [
+      {
+        "text": "you",
+        "dep": "nsubj",
+        "head": "know"
+      },
+      {
+        "text": "know",
+        "dep": "parataxis",
+        "head": "six"
+      },
+      {
+        "text": "six",
+        "dep": "ROOT",
+        "head": "six"
+      },
+      {
+        "text": "or",
+        "dep": "cc",
+        "head": "six"
+      },
+      {
+        "text": "we",
+        "dep": "nsubj",
+        "head": "have"
+      },
+      {
+        "text": "have",
+        "dep": "conj",
+        "head": "six"
+      },
+      {
+        "text": "a",
+        "dep": "det",
+        "head": "medium"
+      },
+      {
+        "text": "medium",
+        "dep": "dobj",
+        "head": "have"
+      },
+      {
+        "text": "on",
+        "dep": "prep",
+        "head": "medium"
+      },
+      {
+        "text": "animals",
+        "dep": "pobj",
+        "head": "on"
+      }
+    ]
+  },
+  {
+    "time": "19-11-2025 09:20:03",
+    "text": "think of it is either",
+    "flagged": 0,
+    "severity": "None",
+    "toxicity_score": 0.001,
+    "entities": [],
+    "dependencies": [
+      {
+        "text": "think",
+        "dep": "csubj",
+        "head": "is"
+      },
+      {
+        "text": "of",
+        "dep": "prep",
+        "head": "think"
+      },
+      {
+        "text": "it",
+        "dep": "pobj",
+        "head": "of"
+      },
+      {
+        "text": "is",
+        "dep": "ROOT",
+        "head": "is"
+      },
+      {
+        "text": "either",
+        "dep": "advmod",
+        "head": "is"
+      }
+    ]
+  },
+  {
+    "time": "19-11-2025 09:20:05",
+    "text": "so know the whole thing is at all",
+    "flagged": 0,
+    "severity": "None",
+    "toxicity_score": 0.001,
+    "entities": [],
+    "dependencies": [
+      {
+        "text": "so",
+        "dep": "advmod",
+        "head": "know"
+      },
+      {
+        "text": "know",
+        "dep": "ROOT",
+        "head": "know"
+      },
+      {
+        "text": "the",
+        "dep": "det",
+        "head": "thing"
+      },
+      {
+        "text": "whole",
+        "dep": "amod",
+        "head": "thing"
+      },
+      {
+        "text": "thing",
+        "dep": "nsubj",
+        "head": "is"
+      },
+      {
+        "text": "is",
+        "dep": "ccomp",
+        "head": "know"
+      },
+      {
+        "text": "at",
+        "dep": "advmod",
+        "head": "all"
+      },
+      {
+        "text": "all",
+        "dep": "advmod",
+        "head": "is"
+      }
+    ]
+  },
+  {
+    "time": "19-11-2025 09:20:18",
+    "text": "the problem is if it if someone is sitting on his it ultimately didn't get selected a bad pun intended oxygen so to big thing that me have using in design and use have movies",
+    "flagged": 0,
+    "severity": "None",
+    "toxicity_score": 0.001,
+    "entities": [],
+    "dependencies": [
+      {
+        "text": "the",
+        "dep": "det",
+        "head": "problem"
+      },
+      {
+        "text": "problem",
+        "dep": "nsubj",
+        "head": "is"
+      },
+      {
+        "text": "is",
+        "dep": "ROOT",
+        "head": "is"
+      },
+      {
+        "text": "if",
+        "dep": "mark",
+        "head": "it"
+      },
+      {
+        "text": "it",
+        "dep": "dep",
+        "head": "is"
+      },
+      {
+        "text": "if",
+        "dep": "mark",
+        "head": "sitting"
+      },
+      {
+        "text": "someone",
+        "dep": "nsubj",
+        "head": "sitting"
+      },
+      {
+        "text": "is",
+        "dep": "aux",
+        "head": "sitting"
+      },
+      {
+        "text": "sitting",
+        "dep": "advcl",
+        "head": "selected"
+      },
+      {
+        "text": "on",
+        "dep": "prep",
+        "head": "sitting"
+      },
+      {
+        "text": "his",
+        "dep": "pobj",
+        "head": "on"
+      },
+      {
+        "text": "it",
+        "dep": "nsubjpass",
+        "head": "selected"
+      },
+      {
+        "text": "ultimately",
+        "dep": "advmod",
+        "head": "selected"
+      },
+      {
+        "text": "did",
+        "dep": "aux",
+        "head": "selected"
+      },
+      {
+        "text": "n't",
+        "dep": "neg",
+        "head": "selected"
+      },
+      {
+        "text": "get",
+        "dep": "auxpass",
+        "head": "selected"
+      },
+      {
+        "text": "selected",
+        "dep": "ccomp",
+        "head": "is"
+      },
+      {
+        "text": "a",
+        "dep": "det",
+        "head": "oxygen"
+      },
+      {
+        "text": "bad",
+        "dep": "amod",
+        "head": "oxygen"
+      },
+      {
+        "text": "pun",
+        "dep": "amod",
+        "head": "oxygen"
+      },
+      {
+        "text": "intended",
+        "dep": "amod",
+        "head": "oxygen"
+      },
+      {
+        "text": "oxygen",
+        "dep": "dobj",
+        "head": "selected"
+      },
+      {
+        "text": "so",
+        "dep": "advmod",
+        "head": "to"
+      },
+      {
+        "text": "to",
+        "dep": "prep",
+        "head": "selected"
+      },
+      {
+        "text": "big",
+        "dep": "amod",
+        "head": "thing"
+      },
+      {
+        "text": "thing",
+        "dep": "nsubj",
+        "head": "using"
+      },
+      {
+        "text": "that",
+        "dep": "dobj",
+        "head": "have"
+      },
+      {
+        "text": "me",
+        "dep": "nsubj",
+        "head": "have"
+      },
+      {
+        "text": "have",
+        "dep": "aux",
+        "head": "using"
+      },
+      {
+        "text": "using",
+        "dep": "advcl",
+        "head": "selected"
+      },
+      {
+        "text": "in",
+        "dep": "prep",
+        "head": "using"
+      },
+      {
+        "text": "design",
+        "dep": "pobj",
+        "head": "in"
+      },
+      {
+        "text": "and",
+        "dep": "cc",
+        "head": "design"
+      },
+      {
+        "text": "use",
+        "dep": "conj",
+        "head": "design"
+      },
+      {
+        "text": "have",
+        "dep": "conj",
+        "head": "selected"
+      },
+      {
+        "text": "movies",
+        "dep": "dobj",
+        "head": "have"
+      }
+    ]
+  },
+  {
+    "time": "19-11-2025 09:20:22",
+    "text": "as the and easy for this one though",
+    "flagged": 0,
+    "severity": "None",
+    "toxicity_score": 0.001,
+    "entities": [],
+    "dependencies": [
+      {
+        "text": "as",
+        "dep": "ROOT",
+        "head": "as"
+      },
+      {
+        "text": "the",
+        "dep": "pobj",
+        "head": "as"
+      },
+      {
+        "text": "and",
+        "dep": "cc",
+        "head": "the"
+      },
+      {
+        "text": "easy",
+        "dep": "conj",
+        "head": "the"
+      },
+      {
+        "text": "for",
+        "dep": "prep",
+        "head": "as"
+      },
+      {
+        "text": "this",
+        "dep": "det",
+        "head": "one"
+      },
+      {
+        "text": "one",
+        "dep": "pobj",
+        "head": "for"
+      },
+      {
+        "text": "though",
+        "dep": "advmod",
+        "head": "as"
+      }
+    ]
+  },
+  {
+    "time": "19-11-2025 09:20:31",
+    "text": "disintegration the gulf dog can come in different states so need to go to at a little bit difficult than giving a few able to do so",
+    "flagged": 0,
+    "severity": "None",
+    "toxicity_score": 0.002,
+    "entities": [
+      {
+        "text": "gulf",
+        "label": "LOC"
+      }
+    ],
+    "dependencies": [
+      {
+        "text": "disintegration",
+        "dep": "npadvmod",
+        "head": "come"
+      },
+      {
+        "text": "the",
+        "dep": "det",
+        "head": "dog"
+      },
+      {
+        "text": "gulf",
+        "dep": "compound",
+        "head": "dog"
+      },
+      {
+        "text": "dog",
+        "dep": "nsubj",
+        "head": "come"
+      },
+      {
+        "text": "can",
+        "dep": "aux",
+        "head": "come"
+      },
+      {
+        "text": "come",
+        "dep": "ROOT",
+        "head": "come"
+      },
+      {
+        "text": "in",
+        "dep": "prep",
+        "head": "come"
+      },
+      {
+        "text": "different",
+        "dep": "amod",
+        "head": "states"
+      },
+      {
+        "text": "states",
+        "dep": "pobj",
+        "head": "in"
+      },
+      {
+        "text": "so",
+        "dep": "advmod",
+        "head": "need"
+      },
+      {
+        "text": "need",
+        "dep": "advcl",
+        "head": "come"
+      },
+      {
+        "text": "to",
+        "dep": "aux",
+        "head": "go"
+      },
+      {
+        "text": "go",
+        "dep": "xcomp",
+        "head": "need"
+      },
+      {
+        "text": "to",
+        "dep": "prep",
+        "head": "go"
+      },
+      {
+        "text": "at",
+        "dep": "prep",
+        "head": "go"
+      },
+      {
+        "text": "a",
+        "dep": "det",
+        "head": "bit"
+      },
+      {
+        "text": "little",
+        "dep": "amod",
+        "head": "bit"
+      },
+      {
+        "text": "bit",
+        "dep": "npadvmod",
+        "head": "difficult"
+      },
+      {
+        "text": "difficult",
+        "dep": "amod",
+        "head": "at"
+      },
+      {
+        "text": "than",
+        "dep": "prep",
+        "head": "difficult"
+      },
+      {
+        "text": "giving",
+        "dep": "pcomp",
+        "head": "than"
+      },
+      {
+        "text": "a",
+        "dep": "quantmod",
+        "head": "few"
+      },
+      {
+        "text": "few",
+        "dep": "dobj",
+        "head": "giving"
+      },
+      {
+        "text": "able",
+        "dep": "amod",
+        "head": "few"
+      },
+      {
+        "text": "to",
+        "dep": "aux",
+        "head": "do"
+      },
+      {
+        "text": "do",
+        "dep": "xcomp",
+        "head": "able"
+      },
+      {
+        "text": "so",
+        "dep": "advmod",
+        "head": "do"
+      }
+    ]
+  },
+  {
+    "time": "19-11-2025 09:20:43",
+    "text": "is that deflated when entered in vegas levels and of but it's a lot better band of usually get don't smile it of easily and does he season even me too",
+    "flagged": 0,
+    "severity": "None",
+    "toxicity_score": 0.002,
+    "entities": [],
+    "dependencies": [
+      {
+        "text": "is",
+        "dep": "auxpass",
+        "head": "deflated"
+      },
+      {
+        "text": "that",
+        "dep": "nsubjpass",
+        "head": "deflated"
+      },
+      {
+        "text": "deflated",
+        "dep": "ROOT",
+        "head": "deflated"
+      },
+      {
+        "text": "when",
+        "dep": "advmod",
+        "head": "entered"
+      },
+      {
+        "text": "entered",
+        "dep": "advcl",
+        "head": "deflated"
+      },
+      {
+        "text": "in",
+        "dep": "prep",
+        "head": "entered"
+      },
+      {
+        "text": "vegas",
+        "dep": "compound",
+        "head": "levels"
+      },
+      {
+        "text": "levels",
+        "dep": "pobj",
+        "head": "in"
+      },
+      {
+        "text": "and",
+        "dep": "cc",
+        "head": "deflated"
+      },
+      {
+        "text": "of",
+        "dep": "conj",
+        "head": "deflated"
+      },
+      {
+        "text": "but",
+        "dep": "cc",
+        "head": "'s"
+      },
+      {
+        "text": "it",
+        "dep": "nsubj",
+        "head": "'s"
+      },
+      {
+        "text": "'s",
+        "dep": "conj",
+        "head": "deflated"
+      },
+      {
+        "text": "a",
+        "dep": "det",
+        "head": "lot"
+      },
+      {
+        "text": "lot",
+        "dep": "npadvmod",
+        "head": "better"
+      },
+      {
+        "text": "better",
+        "dep": "amod",
+        "head": "band"
+      },
+      {
+        "text": "band",
+        "dep": "attr",
+        "head": "'s"
+      },
+      {
+        "text": "of",
+        "dep": "prep",
+        "head": "band"
+      },
+      {
+        "text": "usually",
+        "dep": "advmod",
+        "head": "get"
+      },
+      {
+        "text": "get",
+        "dep": "pcomp",
+        "head": "of"
+      },
+      {
+        "text": "do",
+        "dep": "aux",
+        "head": "smile"
+      },
+      {
+        "text": "n't",
+        "dep": "neg",
+        "head": "smile"
+      },
+      {
+        "text": "smile",
+        "dep": "xcomp",
+        "head": "'s"
+      },
+      {
+        "text": "it",
+        "dep": "dobj",
+        "head": "smile"
+      },
+      {
+        "text": "of",
+        "dep": "prep",
+        "head": "smile"
+      },
+      {
+        "text": "easily",
+        "dep": "pcomp",
+        "head": "of"
+      },
+      {
+        "text": "and",
+        "dep": "cc",
+        "head": "'s"
+      },
+      {
+        "text": "does",
+        "dep": "aux",
+        "head": "season"
+      },
+      {
+        "text": "he",
+        "dep": "nsubj",
+        "head": "season"
+      },
+      {
+        "text": "season",
+        "dep": "conj",
+        "head": "'s"
+      },
+      {
+        "text": "even",
+        "dep": "advmod",
+        "head": "me"
+      },
+      {
+        "text": "me",
+        "dep": "dobj",
+        "head": "season"
+      },
+      {
+        "text": "too",
+        "dep": "advmod",
+        "head": "season"
+      }
+    ]
+  },
+  {
+    "time": "19-11-2025 09:20:47",
+    "text": "and from looking for bit of it seem to confirm that",
+    "flagged": 0,
+    "severity": "None",
+    "toxicity_score": 0.001,
+    "entities": [],
+    "dependencies": [
+      {
+        "text": "and",
+        "dep": "cc",
+        "head": "seem"
+      },
+      {
+        "text": "from",
+        "dep": "prep",
+        "head": "seem"
+      },
+      {
+        "text": "looking",
+        "dep": "pcomp",
+        "head": "from"
+      },
+      {
+        "text": "for",
+        "dep": "prep",
+        "head": "looking"
+      },
+      {
+        "text": "bit",
+        "dep": "pobj",
+        "head": "for"
+      },
+      {
+        "text": "of",
+        "dep": "prep",
+        "head": "bit"
+      },
+      {
+        "text": "it",
+        "dep": "pobj",
+        "head": "of"
+      },
+      {
+        "text": "seem",
+        "dep": "ROOT",
+        "head": "seem"
+      },
+      {
+        "text": "to",
+        "dep": "aux",
+        "head": "confirm"
+      },
+      {
+        "text": "confirm",
+        "dep": "xcomp",
+        "head": "seem"
+      },
+      {
+        "text": "that",
+        "dep": "dobj",
+        "head": "confirm"
+      }
+    ]
+  },
+  {
+    "time": "19-11-2025 09:20:53",
+    "text": "mean from that se da da da vinci like the guy",
+    "flagged": 0,
+    "severity": "None",
+    "toxicity_score": 0.001,
+    "entities": [],
+    "dependencies": [
+      {
+        "text": "mean",
+        "dep": "ROOT",
+        "head": "mean"
+      },
+      {
+        "text": "from",
+        "dep": "prep",
+        "head": "mean"
+      },
+      {
+        "text": "that",
+        "dep": "det",
+        "head": "vinci"
+      },
+      {
+        "text": "se",
+        "dep": "compound",
+        "head": "vinci"
+      },
+      {
+        "text": "da",
+        "dep": "compound",
+        "head": "vinci"
+      },
+      {
+        "text": "da",
+        "dep": "compound",
+        "head": "vinci"
+      },
+      {
+        "text": "da",
+        "dep": "compound",
+        "head": "vinci"
+      },
+      {
+        "text": "vinci",
+        "dep": "pobj",
+        "head": "from"
+      },
+      {
+        "text": "like",
+        "dep": "prep",
+        "head": "vinci"
+      },
+      {
+        "text": "the",
+        "dep": "det",
+        "head": "guy"
+      },
+      {
+        "text": "guy",
+        "dep": "pobj",
+        "head": "like"
+      }
+    ]
+  },
+  {
+    "time": "19-11-2025 09:21:14",
+    "text": "see if it is taking the takes the road and the hit something based on the computers and it'll be done on the thing is that if i take that was not looking that was not looking in stock and is big and based on that i don't think this called is beginning to store the wheel and if it's toxic and to be shown in the next photos of if",
+    "flagged": 0,
+    "severity": "None",
+    "toxicity_score": 0.001,
+    "entities": [],
+    "dependencies": [
+      {
+        "text": "see",
+        "dep": "intj",
+        "head": "is"
+      },
+      {
+        "text": "if",
+        "dep": "mark",
+        "head": "taking"
+      },
+      {
+        "text": "it",
+        "dep": "nsubj",
+        "head": "taking"
+      },
+      {
+        "text": "is",
+        "dep": "aux",
+        "head": "taking"
+      },
+      {
+        "text": "taking",
+        "dep": "ccomp",
+        "head": "see"
+      },
+      {
+        "text": "the",
+        "dep": "det",
+        "head": "takes"
+      },
+      {
+        "text": "takes",
+        "dep": "dobj",
+        "head": "taking"
+      },
+      {
+        "text": "the",
+        "dep": "det",
+        "head": "road"
+      },
+      {
+        "text": "road",
+        "dep": "dobj",
+        "head": "takes"
+      },
+      {
+        "text": "and",
+        "dep": "cc",
+        "head": "taking"
+      },
+      {
+        "text": "the",
+        "dep": "det",
+        "head": "something"
+      },
+      {
+        "text": "hit",
+        "dep": "amod",
+        "head": "something"
+      },
+      {
+        "text": "something",
+        "dep": "conj",
+        "head": "taking"
+      },
+      {
+        "text": "based",
+        "dep": "acl",
+        "head": "something"
+      },
+      {
+        "text": "on",
+        "dep": "prep",
+        "head": "based"
+      },
+      {
+        "text": "the",
+        "dep": "det",
+        "head": "computers"
+      },
+      {
+        "text": "computers",
+        "dep": "pobj",
+        "head": "on"
+      },
+      {
+        "text": "and",
+        "dep": "cc",
+        "head": "taking"
+      },
+      {
+        "text": "it",
+        "dep": "nsubjpass",
+        "head": "done"
+      },
+      {
+        "text": "'ll",
+        "dep": "aux",
+        "head": "done"
+      },
+      {
+        "text": "be",
+        "dep": "auxpass",
+        "head": "done"
+      },
+      {
+        "text": "done",
+        "dep": "conj",
+        "head": "taking"
+      },
+      {
+        "text": "on",
+        "dep": "prep",
+        "head": "done"
+      },
+      {
+        "text": "the",
+        "dep": "det",
+        "head": "thing"
+      },
+      {
+        "text": "thing",
+        "dep": "pobj",
+        "head": "on"
+      },
+      {
+        "text": "is",
+        "dep": "ROOT",
+        "head": "is"
+      },
+      {
+        "text": "that",
+        "dep": "mark",
+        "head": "looking"
+      },
+      {
+        "text": "if",
+        "dep": "mark",
+        "head": "take"
+      },
+      {
+        "text": "i",
+        "dep": "nsubj",
+        "head": "take"
+      },
+      {
+        "text": "take",
+        "dep": "advcl",
+        "head": "looking"
+      },
+      {
+        "text": "that",
+        "dep": "nsubj",
+        "head": "looking"
+      },
+      {
+        "text": "was",
+        "dep": "aux",
+        "head": "looking"
+      },
+      {
+        "text": "not",
+        "dep": "neg",
+        "head": "looking"
+      },
+      {
+        "text": "looking",
+        "dep": "ccomp",
+        "head": "is"
+      },
+      {
+        "text": "that",
+        "dep": "nsubj",
+        "head": "looking"
+      },
+      {
+        "text": "was",
+        "dep": "aux",
+        "head": "looking"
+      },
+      {
+        "text": "not",
+        "dep": "neg",
+        "head": "looking"
+      },
+      {
+        "text": "looking",
+        "dep": "ccomp",
+        "head": "looking"
+      },
+      {
+        "text": "in",
+        "dep": "prep",
+        "head": "looking"
+      },
+      {
+        "text": "stock",
+        "dep": "pobj",
+        "head": "in"
+      },
+      {
+        "text": "and",
+        "dep": "cc",
+        "head": "looking"
+      },
+      {
+        "text": "is",
+        "dep": "conj",
+        "head": "looking"
+      },
+      {
+        "text": "big",
+        "dep": "acomp",
+        "head": "is"
+      },
+      {
+        "text": "and",
+        "dep": "cc",
+        "head": "big"
+      },
+      {
+        "text": "based",
+        "dep": "conj",
+        "head": "big"
+      },
+      {
+        "text": "on",
+        "dep": "prep",
+        "head": "based"
+      },
+      {
+        "text": "that",
+        "dep": "mark",
+        "head": "think"
+      },
+      {
+        "text": "i",
+        "dep": "nsubj",
+        "head": "think"
+      },
+      {
+        "text": "do",
+        "dep": "aux",
+        "head": "think"
+      },
+      {
+        "text": "n't",
+        "dep": "neg",
+        "head": "think"
+      },
+      {
+        "text": "think",
+        "dep": "dep",
+        "head": "looking"
+      },
+      {
+        "text": "this",
+        "dep": "det",
+        "head": "called"
+      },
+      {
+        "text": "called",
+        "dep": "nsubj",
+        "head": "beginning"
+      },
+      {
+        "text": "is",
+        "dep": "aux",
+        "head": "beginning"
+      },
+      {
+        "text": "beginning",
+        "dep": "ccomp",
+        "head": "think"
+      },
+      {
+        "text": "to",
+        "dep": "aux",
+        "head": "store"
+      },
+      {
+        "text": "store",
+        "dep": "xcomp",
+        "head": "beginning"
+      },
+      {
+        "text": "the",
+        "dep": "det",
+        "head": "wheel"
+      },
+      {
+        "text": "wheel",
+        "dep": "dobj",
+        "head": "store"
+      },
+      {
+        "text": "and",
+        "dep": "cc",
+        "head": "beginning"
+      },
+      {
+        "text": "if",
+        "dep": "mark",
+        "head": "'s"
+      },
+      {
+        "text": "it",
+        "dep": "nsubj",
+        "head": "'s"
+      },
+      {
+        "text": "'s",
+        "dep": "advcl",
+        "head": "think"
+      },
+      {
+        "text": "toxic",
+        "dep": "acomp",
+        "head": "'s"
+      },
+      {
+        "text": "and",
+        "dep": "cc",
+        "head": "'s"
+      },
+      {
+        "text": "to",
+        "dep": "aux",
+        "head": "shown"
+      },
+      {
+        "text": "be",
+        "dep": "auxpass",
+        "head": "shown"
+      },
+      {
+        "text": "shown",
+        "dep": "conj",
+        "head": "'s"
+      },
+      {
+        "text": "in",
+        "dep": "prep",
+        "head": "shown"
+      },
+      {
+        "text": "the",
+        "dep": "det",
+        "head": "photos"
+      },
+      {
+        "text": "next",
+        "dep": "amod",
+        "head": "photos"
+      },
+      {
+        "text": "photos",
+        "dep": "pobj",
+        "head": "in"
+      },
+      {
+        "text": "of",
+        "dep": "prep",
+        "head": "photos"
+      },
+      {
+        "text": "if",
+        "dep": "pobj",
+        "head": "of"
+      }
+    ]
+  },
+  {
+    "time": "19-11-2025 09:21:24",
+    "text": "i do the right of the data zero points in next to preserve door or something like of you can take located on lee",
+    "flagged": 0,
+    "severity": "None",
+    "toxicity_score": 0.001,
+    "entities": [
+      {
+        "text": "zero",
+        "label": "CARDINAL"
+      }
+    ],
+    "dependencies": [
+      {
+        "text": "i",
+        "dep": "nsubj",
+        "head": "do"
+      },
+      {
+        "text": "do",
+        "dep": "ROOT",
+        "head": "do"
+      },
+      {
+        "text": "the",
+        "dep": "det",
+        "head": "right"
+      },
+      {
+        "text": "right",
+        "dep": "dobj",
+        "head": "do"
+      },
+      {
+        "text": "of",
+        "dep": "prep",
+        "head": "right"
+      },
+      {
+        "text": "the",
+        "dep": "det",
+        "head": "data"
+      },
+      {
+        "text": "data",
+        "dep": "pobj",
+        "head": "of"
+      },
+      {
+        "text": "zero",
+        "dep": "nummod",
+        "head": "points"
+      },
+      {
+        "text": "points",
+        "dep": "npadvmod",
+        "head": "do"
+      },
+      {
+        "text": "in",
+        "dep": "prep",
+        "head": "do"
+      },
+      {
+        "text": "next",
+        "dep": "pobj",
+        "head": "in"
+      },
+      {
+        "text": "to",
+        "dep": "aux",
+        "head": "preserve"
+      },
+      {
+        "text": "preserve",
+        "dep": "advcl",
+        "head": "do"
+      },
+      {
+        "text": "door",
+        "dep": "dobj",
+        "head": "preserve"
+      },
+      {
+        "text": "or",
+        "dep": "cc",
+        "head": "preserve"
+      },
+      {
+        "text": "something",
+        "dep": "conj",
+        "head": "preserve"
+      },
+      {
+        "text": "like",
+        "dep": "prep",
+        "head": "something"
+      },
+      {
+        "text": "of",
+        "dep": "prep",
+        "head": "like"
+      },
+      {
+        "text": "you",
+        "dep": "pobj",
+        "head": "of"
+      },
+      {
+        "text": "can",
+        "dep": "aux",
+        "head": "take"
+      },
+      {
+        "text": "take",
+        "dep": "conj",
+        "head": "do"
+      },
+      {
+        "text": "located",
+        "dep": "xcomp",
+        "head": "take"
+      },
+      {
+        "text": "on",
+        "dep": "prep",
+        "head": "located"
+      },
+      {
+        "text": "lee",
+        "dep": "pobj",
+        "head": "on"
+      }
+    ]
+  },
+  {
+    "time": "19-11-2025 09:21:30",
+    "text": "mean you don't something you can decide if a day of my dog is that",
+    "flagged": 0,
+    "severity": "None",
+    "toxicity_score": 0.021,
+    "entities": [],
+    "dependencies": [
+      {
+        "text": "mean",
+        "dep": "parataxis",
+        "head": "do"
+      },
+      {
+        "text": "you",
+        "dep": "nsubj",
+        "head": "do"
+      },
+      {
+        "text": "do",
+        "dep": "ROOT",
+        "head": "do"
+      },
+      {
+        "text": "n't",
+        "dep": "neg",
+        "head": "something"
+      },
+      {
+        "text": "something",
+        "dep": "dobj",
+        "head": "do"
+      },
+      {
+        "text": "you",
+        "dep": "nsubj",
+        "head": "decide"
+      },
+      {
+        "text": "can",
+        "dep": "aux",
+        "head": "decide"
+      },
+      {
+        "text": "decide",
+        "dep": "relcl",
+        "head": "something"
+      },
+      {
+        "text": "if",
+        "dep": "mark",
+        "head": "is"
+      },
+      {
+        "text": "a",
+        "dep": "det",
+        "head": "day"
+      },
+      {
+        "text": "day",
+        "dep": "nsubj",
+        "head": "is"
+      },
+      {
+        "text": "of",
+        "dep": "prep",
+        "head": "day"
+      },
+      {
+        "text": "my",
+        "dep": "poss",
+        "head": "dog"
+      },
+      {
+        "text": "dog",
+        "dep": "pobj",
+        "head": "of"
+      },
+      {
+        "text": "is",
+        "dep": "advcl",
+        "head": "do"
+      },
+      {
+        "text": "that",
+        "dep": "punct",
+        "head": "do"
+      }
+    ]
+  },
+  {
+    "time": "19-11-2025 09:21:34",
+    "text": "yeah",
+    "flagged": 0,
+    "severity": "None",
+    "toxicity_score": 0.002,
+    "entities": [],
+    "dependencies": [
+      {
+        "text": "yeah",
+        "dep": "ROOT",
+        "head": "yeah"
+      }
+    ]
+  },
+  {
+    "time": "19-11-2025 09:21:36",
+    "text": "the url you are a dog",
+    "flagged": 1,
+    "severity": "High",
+    "toxicity_score": 0.844,
+    "entities": [],
+    "dependencies": [
+      {
+        "text": "the",
+        "dep": "det",
+        "head": "url"
+      },
+      {
+        "text": "url",
+        "dep": "dep",
+        "head": "are"
+      },
+      {
+        "text": "you",
+        "dep": "nsubj",
+        "head": "are"
+      },
+      {
+        "text": "are",
+        "dep": "ROOT",
+        "head": "are"
+      },
+      {
+        "text": "a",
+        "dep": "det",
+        "head": "dog"
+      },
+      {
+        "text": "dog",
+        "dep": "attr",
+        "head": "are"
+      }
+    ]
+  },
+  {
+    "time": "19-11-2025 09:21:44",
+    "text": "see a movie like a really good at when based on the adult city",
+    "flagged": 0,
+    "severity": "None",
+    "toxicity_score": 0.001,
+    "entities": [],
+    "dependencies": [
+      {
+        "text": "see",
+        "dep": "ROOT",
+        "head": "see"
+      },
+      {
+        "text": "a",
+        "dep": "det",
+        "head": "movie"
+      },
+      {
+        "text": "movie",
+        "dep": "dobj",
+        "head": "see"
+      },
+      {
+        "text": "like",
+        "dep": "prep",
+        "head": "movie"
+      },
+      {
+        "text": "a",
+        "dep": "det",
+        "head": "good"
+      },
+      {
+        "text": "really",
+        "dep": "advmod",
+        "head": "good"
+      },
+      {
+        "text": "good",
+        "dep": "pobj",
+        "head": "like"
+      },
+      {
+        "text": "at",
+        "dep": "prep",
+        "head": "good"
+      },
+      {
+        "text": "when",
+        "dep": "advmod",
+        "head": "based"
+      },
+      {
+        "text": "based",
+        "dep": "pcomp",
+        "head": "at"
+      },
+      {
+        "text": "on",
+        "dep": "prep",
+        "head": "based"
+      },
+      {
+        "text": "the",
+        "dep": "det",
+        "head": "city"
+      },
+      {
+        "text": "adult",
+        "dep": "compound",
+        "head": "city"
+      },
+      {
+        "text": "city",
+        "dep": "pobj",
+        "head": "on"
+      }
+    ]
+  },
+  {
+    "time": "19-11-2025 09:21:48",
+    "text": "nico for my system voters in the game and be obviously there",
+    "flagged": 0,
+    "severity": "None",
+    "toxicity_score": 0.001,
+    "entities": [],
+    "dependencies": [
+      {
+        "text": "nico",
+        "dep": "ROOT",
+        "head": "nico"
+      },
+      {
+        "text": "for",
+        "dep": "prep",
+        "head": "nico"
+      },
+      {
+        "text": "my",
+        "dep": "poss",
+        "head": "voters"
+      },
+      {
+        "text": "system",
+        "dep": "compound",
+        "head": "voters"
+      },
+      {
+        "text": "voters",
+        "dep": "pobj",
+        "head": "for"
+      },
+      {
+        "text": "in",
+        "dep": "prep",
+        "head": "voters"
+      },
+      {
+        "text": "the",
+        "dep": "det",
+        "head": "game"
+      },
+      {
+        "text": "game",
+        "dep": "pobj",
+        "head": "in"
+      },
+      {
+        "text": "and",
+        "dep": "cc",
+        "head": "nico"
+      },
+      {
+        "text": "be",
+        "dep": "conj",
+        "head": "nico"
+      },
+      {
+        "text": "obviously",
+        "dep": "advmod",
+        "head": "be"
+      },
+      {
+        "text": "there",
+        "dep": "advmod",
+        "head": "be"
+      }
+    ]
+  },
+  {
+    "time": "19-11-2025 09:21:54",
+    "text": "i like my dog is that this is like for that's because now does not alter the",
+    "flagged": 0,
+    "severity": "None",
+    "toxicity_score": 0.002,
+    "entities": [],
+    "dependencies": [
+      {
+        "text": "i",
+        "dep": "nsubj",
+        "head": "is"
+      },
+      {
+        "text": "like",
+        "dep": "prep",
+        "head": "i"
+      },
+      {
+        "text": "my",
+        "dep": "poss",
+        "head": "dog"
+      },
+      {
+        "text": "dog",
+        "dep": "pobj",
+        "head": "like"
+      },
+      {
+        "text": "is",
+        "dep": "ROOT",
+        "head": "is"
+      },
+      {
+        "text": "that",
+        "dep": "mark",
+        "head": "is"
+      },
+      {
+        "text": "this",
+        "dep": "nsubj",
+        "head": "is"
+      },
+      {
+        "text": "is",
+        "dep": "ccomp",
+        "head": "is"
+      },
+      {
+        "text": "like",
+        "dep": "prep",
+        "head": "is"
+      },
+      {
+        "text": "for",
+        "dep": "mark",
+        "head": "'s"
+      },
+      {
+        "text": "that",
+        "dep": "nsubj",
+        "head": "'s"
+      },
+      {
+        "text": "'s",
+        "dep": "advcl",
+        "head": "is"
+      },
+      {
+        "text": "because",
+        "dep": "mark",
+        "head": "alter"
+      },
+      {
+        "text": "now",
+        "dep": "advmod",
+        "head": "alter"
+      },
+      {
+        "text": "does",
+        "dep": "aux",
+        "head": "alter"
+      },
+      {
+        "text": "not",
+        "dep": "neg",
+        "head": "alter"
+      },
+      {
+        "text": "alter",
+        "dep": "advcl",
+        "head": "is"
+      },
+      {
+        "text": "the",
+        "dep": "punct",
+        "head": "is"
+      }
+    ]
+  },
+  {
+    "time": "19-11-2025 09:21:59",
+    "text": "oh dear we are would enjoy using this",
+    "flagged": 0,
+    "severity": "None",
+    "toxicity_score": 0.001,
+    "entities": [],
+    "dependencies": [
+      {
+        "text": "oh",
+        "dep": "intj",
+        "head": "are"
+      },
+      {
+        "text": "dear",
+        "dep": "intj",
+        "head": "oh"
+      },
+      {
+        "text": "we",
+        "dep": "nsubj",
+        "head": "are"
+      },
+      {
+        "text": "are",
+        "dep": "ROOT",
+        "head": "are"
+      },
+      {
+        "text": "would",
+        "dep": "aux",
+        "head": "enjoy"
+      },
+      {
+        "text": "enjoy",
+        "dep": "ccomp",
+        "head": "are"
+      },
+      {
+        "text": "using",
+        "dep": "xcomp",
+        "head": "enjoy"
+      },
+      {
+        "text": "this",
+        "dep": "dobj",
+        "head": "using"
+      }
+    ]
+  },
+  {
+    "time": "19-11-2025 09:22:08",
+    "text": "yeah you think id in the was no one is voice recognition and your mind speech to text domination in chicago",
+    "flagged": 0,
+    "severity": "None",
+    "toxicity_score": 0.067,
+    "entities": [
+      {
+        "text": "chicago",
+        "label": "GPE"
+      }
+    ],
+    "dependencies": [
+      {
+        "text": "yeah",
+        "dep": "intj",
+        "head": "think"
+      },
+      {
+        "text": "you",
+        "dep": "nsubj",
+        "head": "think"
+      },
+      {
+        "text": "think",
+        "dep": "ROOT",
+        "head": "think"
+      },
+      {
+        "text": "i",
+        "dep": "nsubj",
+        "head": "d"
+      },
+      {
+        "text": "d",
+        "dep": "nsubj",
+        "head": "was"
+      },
+      {
+        "text": "in",
+        "dep": "prep",
+        "head": "d"
+      },
+      {
+        "text": "the",
+        "dep": "pobj",
+        "head": "in"
+      },
+      {
+        "text": "was",
+        "dep": "ccomp",
+        "head": "think"
+      },
+      {
+        "text": "no",
+        "dep": "det",
+        "head": "one"
+      },
+      {
+        "text": "one",
+        "dep": "nsubj",
+        "head": "is"
+      },
+      {
+        "text": "is",
+        "dep": "ccomp",
+        "head": "was"
+      },
+      {
+        "text": "voice",
+        "dep": "compound",
+        "head": "recognition"
+      },
+      {
+        "text": "recognition",
+        "dep": "attr",
+        "head": "is"
+      },
+      {
+        "text": "and",
+        "dep": "cc",
+        "head": "recognition"
+      },
+      {
+        "text": "your",
+        "dep": "poss",
+        "head": "speech"
+      },
+      {
+        "text": "mind",
+        "dep": "compound",
+        "head": "speech"
+      },
+      {
+        "text": "speech",
+        "dep": "conj",
+        "head": "recognition"
+      },
+      {
+        "text": "to",
+        "dep": "prep",
+        "head": "is"
+      },
+      {
+        "text": "text",
+        "dep": "compound",
+        "head": "domination"
+      },
+      {
+        "text": "domination",
+        "dep": "pobj",
+        "head": "to"
+      },
+      {
+        "text": "in",
+        "dep": "prep",
+        "head": "domination"
+      },
+      {
+        "text": "chicago",
+        "dep": "pobj",
+        "head": "in"
+      }
+    ]
+  },
+  {
+    "time": "19-11-2025 09:22:12",
+    "text": "ferdinand of the oscars like do english",
+    "flagged": 0,
+    "severity": "None",
+    "toxicity_score": 0.004,
+    "entities": [
+      {
+        "text": "english",
+        "label": "LANGUAGE"
+      }
+    ],
+    "dependencies": [
+      {
+        "text": "ferdinand",
+        "dep": "ROOT",
+        "head": "ferdinand"
+      },
+      {
+        "text": "of",
+        "dep": "prep",
+        "head": "ferdinand"
+      },
+      {
+        "text": "the",
+        "dep": "det",
+        "head": "oscars"
+      },
+      {
+        "text": "oscars",
+        "dep": "pobj",
+        "head": "of"
+      },
+      {
+        "text": "like",
+        "dep": "mark",
+        "head": "do"
+      },
+      {
+        "text": "do",
+        "dep": "relcl",
+        "head": "ferdinand"
+      },
+      {
+        "text": "english",
+        "dep": "dobj",
+        "head": "do"
+      }
+    ]
+  },
+  {
+    "time": "19-11-2025 09:22:19",
+    "text": "was conditional this one is a motive least ugly for english input because when",
+    "flagged": 0,
+    "severity": "None",
+    "toxicity_score": 0.002,
+    "entities": [
+      {
+        "text": "english",
+        "label": "NORP"
+      }
+    ],
+    "dependencies": [
+      {
+        "text": "was",
+        "dep": "advcl",
+        "head": "is"
+      },
+      {
+        "text": "conditional",
+        "dep": "acomp",
+        "head": "was"
+      },
+      {
+        "text": "this",
+        "dep": "det",
+        "head": "one"
+      },
+      {
+        "text": "one",
+        "dep": "nsubj",
+        "head": "is"
+      },
+      {
+        "text": "is",
+        "dep": "ROOT",
+        "head": "is"
+      },
+      {
+        "text": "a",
+        "dep": "det",
+        "head": "motive"
+      },
+      {
+        "text": "motive",
+        "dep": "npadvmod",
+        "head": "ugly"
+      },
+      {
+        "text": "least",
+        "dep": "advmod",
+        "head": "ugly"
+      },
+      {
+        "text": "ugly",
+        "dep": "acomp",
+        "head": "is"
+      },
+      {
+        "text": "for",
+        "dep": "prep",
+        "head": "is"
+      },
+      {
+        "text": "english",
+        "dep": "amod",
+        "head": "input"
+      },
+      {
+        "text": "input",
+        "dep": "pobj",
+        "head": "for"
+      },
+      {
+        "text": "because",
+        "dep": "prep",
+        "head": "is"
+      },
+      {
+        "text": "when",
+        "dep": "pcomp",
+        "head": "because"
+      }
+    ]
+  },
+  {
+    "time": "19-11-2025 09:22:35",
+    "text": "a small english in india an international incident if i just going and he really do everybody says he can do it's just er den the logic to the local level to to keep him they wouldn't have to get older",
+    "flagged": 0,
+    "severity": "None",
+    "toxicity_score": 0.001,
+    "entities": [
+      {
+        "text": "english",
+        "label": "LANGUAGE"
+      },
+      {
+        "text": "india",
+        "label": "GPE"
+      }
+    ],
+    "dependencies": [
+      {
+        "text": "a",
+        "dep": "det",
+        "head": "english"
+      },
+      {
+        "text": "small",
+        "dep": "amod",
+        "head": "english"
+      },
+      {
+        "text": "english",
+        "dep": "nsubj",
+        "head": "incident"
+      },
+      {
+        "text": "in",
+        "dep": "prep",
+        "head": "english"
+      },
+      {
+        "text": "india",
+        "dep": "pobj",
+        "head": "in"
+      },
+      {
+        "text": "an",
+        "dep": "det",
+        "head": "incident"
+      },
+      {
+        "text": "international",
+        "dep": "amod",
+        "head": "incident"
+      },
+      {
+        "text": "incident",
+        "dep": "ROOT",
+        "head": "incident"
+      },
+      {
+        "text": "if",
+        "dep": "mark",
+        "head": "going"
+      },
+      {
+        "text": "i",
+        "dep": "nsubj",
+        "head": "going"
+      },
+      {
+        "text": "just",
+        "dep": "advmod",
+        "head": "going"
+      },
+      {
+        "text": "going",
+        "dep": "advcl",
+        "head": "incident"
+      },
+      {
+        "text": "and",
+        "dep": "cc",
+        "head": "do"
+      },
+      {
+        "text": "he",
+        "dep": "nsubj",
+        "head": "do"
+      },
+      {
+        "text": "really",
+        "dep": "advmod",
+        "head": "do"
+      },
+      {
+        "text": "do",
+        "dep": "aux",
+        "head": "says"
+      },
+      {
+        "text": "everybody",
+        "dep": "nsubj",
+        "head": "says"
+      },
+      {
+        "text": "says",
+        "dep": "ccomp",
+        "head": "'s"
+      },
+      {
+        "text": "he",
+        "dep": "nsubj",
+        "head": "do"
+      },
+      {
+        "text": "can",
+        "dep": "aux",
+        "head": "do"
+      },
+      {
+        "text": "do",
+        "dep": "ccomp",
+        "head": "says"
+      },
+      {
+        "text": "it",
+        "dep": "nsubj",
+        "head": "'s"
+      },
+      {
+        "text": "'s",
+        "dep": "ROOT",
+        "head": "'s"
+      },
+      {
+        "text": "just",
+        "dep": "advmod",
+        "head": "den"
+      },
+      {
+        "text": "er",
+        "dep": "intj",
+        "head": "den"
+      },
+      {
+        "text": "den",
+        "dep": "xcomp",
+        "head": "'s"
+      },
+      {
+        "text": "the",
+        "dep": "det",
+        "head": "logic"
+      },
+      {
+        "text": "logic",
+        "dep": "dobj",
+        "head": "den"
+      },
+      {
+        "text": "to",
+        "dep": "prep",
+        "head": "den"
+      },
+      {
+        "text": "the",
+        "dep": "det",
+        "head": "level"
+      },
+      {
+        "text": "local",
+        "dep": "amod",
+        "head": "level"
+      },
+      {
+        "text": "level",
+        "dep": "pobj",
+        "head": "to"
+      },
+      {
+        "text": "to",
+        "dep": "xcomp",
+        "head": "'s"
+      },
+      {
+        "text": "to",
+        "dep": "aux",
+        "head": "keep"
+      },
+      {
+        "text": "keep",
+        "dep": "xcomp",
+        "head": "'s"
+      },
+      {
+        "text": "him",
+        "dep": "dobj",
+        "head": "keep"
+      },
+      {
+        "text": "they",
+        "dep": "nsubj",
+        "head": "have"
+      },
+      {
+        "text": "would",
+        "dep": "aux",
+        "head": "have"
+      },
+      {
+        "text": "n't",
+        "dep": "neg",
+        "head": "have"
+      },
+      {
+        "text": "have",
+        "dep": "ccomp",
+        "head": "keep"
+      },
+      {
+        "text": "to",
+        "dep": "aux",
+        "head": "get"
+      },
+      {
+        "text": "get",
+        "dep": "xcomp",
+        "head": "have"
+      },
+      {
+        "text": "older",
+        "dep": "acomp",
+        "head": "get"
+      }
+    ]
+  },
+  {
+    "time": "19-11-2025 09:22:43",
+    "text": "to developmental it with the a dozen this way to getting seven languages i saw little trade center with me",
+    "flagged": 0,
+    "severity": "None",
+    "toxicity_score": 0.001,
+    "entities": [
+      {
+        "text": "dozen",
+        "label": "CARDINAL"
+      },
+      {
+        "text": "seven",
+        "label": "CARDINAL"
+      }
+    ],
+    "dependencies": [
+      {
+        "text": "to",
+        "dep": "aux",
+        "head": "developmental"
+      },
+      {
+        "text": "developmental",
+        "dep": "ROOT",
+        "head": "developmental"
+      },
+      {
+        "text": "it",
+        "dep": "dobj",
+        "head": "developmental"
+      },
+      {
+        "text": "with",
+        "dep": "prep",
+        "head": "developmental"
+      },
+      {
+        "text": "the",
+        "dep": "det",
+        "head": "dozen"
+      },
+      {
+        "text": "a",
+        "dep": "quantmod",
+        "head": "dozen"
+      },
+      {
+        "text": "dozen",
+        "dep": "nummod",
+        "head": "way"
+      },
+      {
+        "text": "this",
+        "dep": "det",
+        "head": "way"
+      },
+      {
+        "text": "way",
+        "dep": "pobj",
+        "head": "with"
+      },
+      {
+        "text": "to",
+        "dep": "prep",
+        "head": "developmental"
+      },
+      {
+        "text": "getting",
+        "dep": "pcomp",
+        "head": "to"
+      },
+      {
+        "text": "seven",
+        "dep": "nummod",
+        "head": "languages"
+      },
+      {
+        "text": "languages",
+        "dep": "dobj",
+        "head": "getting"
+      },
+      {
+        "text": "i",
+        "dep": "nsubj",
+        "head": "saw"
+      },
+      {
+        "text": "saw",
+        "dep": "relcl",
+        "head": "languages"
+      },
+      {
+        "text": "little",
+        "dep": "amod",
+        "head": "center"
+      },
+      {
+        "text": "trade",
+        "dep": "compound",
+        "head": "center"
+      },
+      {
+        "text": "center",
+        "dep": "dobj",
+        "head": "saw"
+      },
+      {
+        "text": "with",
+        "dep": "prep",
+        "head": "center"
+      },
+      {
+        "text": "me",
+        "dep": "pobj",
+        "head": "with"
+      }
+    ]
+  },
+  {
+    "time": "19-11-2025 09:22:49",
+    "text": "in this revenge poaching into something because it was giving it does that does",
+    "flagged": 0,
+    "severity": "None",
+    "toxicity_score": 0.02,
+    "entities": [],
+    "dependencies": [
+      {
+        "text": "in",
+        "dep": "prep",
+        "head": "poaching"
+      },
+      {
+        "text": "this",
+        "dep": "det",
+        "head": "revenge"
+      },
+      {
+        "text": "revenge",
+        "dep": "pobj",
+        "head": "in"
+      },
+      {
+        "text": "poaching",
+        "dep": "ROOT",
+        "head": "poaching"
+      },
+      {
+        "text": "into",
+        "dep": "prep",
+        "head": "poaching"
+      },
+      {
+        "text": "something",
+        "dep": "pobj",
+        "head": "into"
+      },
+      {
+        "text": "because",
+        "dep": "mark",
+        "head": "giving"
+      },
+      {
+        "text": "it",
+        "dep": "nsubj",
+        "head": "giving"
+      },
+      {
+        "text": "was",
+        "dep": "aux",
+        "head": "giving"
+      },
+      {
+        "text": "giving",
+        "dep": "advcl",
+        "head": "poaching"
+      },
+      {
+        "text": "it",
+        "dep": "dobj",
+        "head": "giving"
+      },
+      {
+        "text": "does",
+        "dep": "ROOT",
+        "head": "does"
+      },
+      {
+        "text": "that",
+        "dep": "pobj",
+        "head": "does"
+      },
+      {
+        "text": "does",
+        "dep": "punct",
+        "head": "does"
+      }
+    ]
+  },
+  {
+    "time": "19-11-2025 09:22:52",
+    "text": "stop",
+    "flagged": 0,
+    "severity": "None",
+    "toxicity_score": 0.05,
+    "entities": [],
+    "dependencies": [
+      {
+        "text": "stop",
+        "dep": "ROOT",
+        "head": "stop"
+      }
+    ]
+  },
+  {
+    "time": "19-11-2025 09:23:18",
+    "text": "right",
+    "flagged": 0,
+    "severity": "None",
+    "toxicity_score": 0.001,
+    "entities": [],
+    "dependencies": [
+      {
+        "text": "right",
+        "dep": "ROOT",
+        "head": "right"
+      }
+    ]
+  },
+  {
+    "time": "19-11-2025 09:23:35",
+    "text": "one",
+    "flagged": 0,
+    "severity": "None",
+    "toxicity_score": 0.001,
+    "entities": [
+      {
+        "text": "one",
+        "label": "CARDINAL"
+      }
+    ],
+    "dependencies": [
+      {
+        "text": "one",
+        "dep": "ROOT",
+        "head": "one"
+      }
+    ]
+  },
+  {
+    "time": "19-11-2025 12:33:56",
+    "text": "going to vote will you can nigga",
+    "flagged": 1,
+    "severity": "High",
+    "toxicity_score": 0.932,
+    "entities": [],
+    "dependencies": [
+      {
+        "text": "going",
+        "dep": "advcl",
+        "head": "nigga"
+      },
+      {
+        "text": "to",
+        "dep": "aux",
+        "head": "vote"
+      },
+      {
+        "text": "vote",
+        "dep": "xcomp",
+        "head": "going"
+      },
+      {
+        "text": "will",
+        "dep": "aux",
+        "head": "nigga"
+      },
+      {
+        "text": "you",
+        "dep": "nsubj",
+        "head": "nigga"
+      },
+      {
+        "text": "can",
+        "dep": "aux",
+        "head": "nigga"
+      },
+      {
+        "text": "nigga",
+        "dep": "ROOT",
+        "head": "nigga"
+      }
+    ]
+  },
+  {
+    "time": "19-11-2025 12:34:00",
+    "text": "but to",
+    "flagged": 0,
+    "severity": "None",
+    "toxicity_score": 0.001,
+    "entities": [],
+    "dependencies": [
+      {
+        "text": "but",
+        "dep": "cc",
+        "head": "to"
+      },
+      {
+        "text": "to",
+        "dep": "ROOT",
+        "head": "to"
+      }
+    ]
+  },
+  {
+    "time": "19-11-2025 12:34:04",
+    "text": "feeling a little bit easier to win",
+    "flagged": 0,
+    "severity": "None",
+    "toxicity_score": 0.001,
+    "entities": [],
+    "dependencies": [
+      {
+        "text": "feeling",
+        "dep": "ROOT",
+        "head": "feeling"
+      },
+      {
+        "text": "a",
+        "dep": "det",
+        "head": "bit"
+      },
+      {
+        "text": "little",
+        "dep": "amod",
+        "head": "bit"
+      },
+      {
+        "text": "bit",
+        "dep": "npadvmod",
+        "head": "easier"
+      },
+      {
+        "text": "easier",
+        "dep": "acomp",
+        "head": "feeling"
+      },
+      {
+        "text": "to",
+        "dep": "aux",
+        "head": "win"
+      },
+      {
+        "text": "win",
+        "dep": "xcomp",
+        "head": "easier"
+      }
+    ]
+  },
+  {
+    "time": "19-11-2025 12:34:05",
+    "text": "go to go",
+    "flagged": 0,
+    "severity": "None",
+    "toxicity_score": 0.036,
+    "entities": [],
+    "dependencies": [
+      {
+        "text": "go",
+        "dep": "ROOT",
+        "head": "go"
+      },
+      {
+        "text": "to",
+        "dep": "aux",
+        "head": "go"
+      },
+      {
+        "text": "go",
+        "dep": "xcomp",
+        "head": "go"
+      }
+    ]
+  },
+  {
+    "time": "19-11-2025 12:34:10",
+    "text": "god does it go to her",
+    "flagged": 0,
+    "severity": "None",
+    "toxicity_score": 0.007,
+    "entities": [
+      {
+        "text": "god",
+        "label": "PERSON"
+      }
+    ],
+    "dependencies": [
+      {
+        "text": "god",
+        "dep": "nsubj",
+        "head": "go"
+      },
+      {
+        "text": "does",
+        "dep": "aux",
+        "head": "go"
+      },
+      {
+        "text": "it",
+        "dep": "nsubj",
+        "head": "go"
+      },
+      {
+        "text": "go",
+        "dep": "ROOT",
+        "head": "go"
+      },
+      {
+        "text": "to",
+        "dep": "prep",
+        "head": "go"
+      },
+      {
+        "text": "her",
+        "dep": "pobj",
+        "head": "to"
+      }
+    ]
+  },
+  {
+    "time": "19-11-2025 12:34:15",
+    "text": "in to give with didn't go to hell",
+    "flagged": 0,
+    "severity": "Low",
+    "toxicity_score": 0.19,
+    "entities": [],
+    "dependencies": [
+      {
+        "text": "in",
+        "dep": "prep",
+        "head": "go"
+      },
+      {
+        "text": "to",
+        "dep": "aux",
+        "head": "give"
+      },
+      {
+        "text": "give",
+        "dep": "advcl",
+        "head": "in"
+      },
+      {
+        "text": "with",
+        "dep": "prep",
+        "head": "give"
+      },
+      {
+        "text": "did",
+        "dep": "aux",
+        "head": "go"
+      },
+      {
+        "text": "n't",
+        "dep": "neg",
+        "head": "go"
+      },
+      {
+        "text": "go",
+        "dep": "ROOT",
+        "head": "go"
+      },
+      {
+        "text": "to",
+        "dep": "prep",
+        "head": "go"
+      },
+      {
+        "text": "hell",
+        "dep": "pobj",
+        "head": "to"
+      }
+    ]
+  },
+  {
+    "time": "19-11-2025 12:34:18",
+    "text": "are",
+    "flagged": 0,
+    "severity": "None",
+    "toxicity_score": 0.002,
+    "entities": [],
+    "dependencies": [
+      {
+        "text": "are",
+        "dep": "ROOT",
+        "head": "are"
+      }
+    ]
+  },
+  {
+    "time": "19-11-2025 12:34:26",
+    "text": "void oh hell is not a bad word and then at least know the had to those good",
+    "flagged": 0,
+    "severity": "Low",
+    "toxicity_score": 0.12,
+    "entities": [],
+    "dependencies": [
+      {
+        "text": "void",
+        "dep": "ROOT",
+        "head": "void"
+      },
+      {
+        "text": "oh",
+        "dep": "intj",
+        "head": "is"
+      },
+      {
+        "text": "hell",
+        "dep": "nsubj",
+        "head": "is"
+      },
+      {
+        "text": "is",
+        "dep": "ROOT",
+        "head": "is"
+      },
+      {
+        "text": "not",
+        "dep": "neg",
+        "head": "is"
+      },
+      {
+        "text": "a",
+        "dep": "det",
+        "head": "word"
+      },
+      {
+        "text": "bad",
+        "dep": "amod",
+        "head": "word"
+      },
+      {
+        "text": "word",
+        "dep": "attr",
+        "head": "is"
+      },
+      {
+        "text": "and",
+        "dep": "cc",
+        "head": "is"
+      },
+      {
+        "text": "then",
+        "dep": "advmod",
+        "head": "know"
+      },
+      {
+        "text": "at",
+        "dep": "advmod",
+        "head": "least"
+      },
+      {
+        "text": "least",
+        "dep": "advmod",
+        "head": "know"
+      },
+      {
+        "text": "know",
+        "dep": "conj",
+        "head": "is"
+      },
+      {
+        "text": "the",
+        "dep": "nsubj",
+        "head": "had"
+      },
+      {
+        "text": "had",
+        "dep": "dobj",
+        "head": "know"
+      },
+      {
+        "text": "to",
+        "dep": "prep",
+        "head": "had"
+      },
+      {
+        "text": "those",
+        "dep": "pobj",
+        "head": "to"
+      },
+      {
+        "text": "good",
+        "dep": "amod",
+        "head": "those"
+      }
+    ]
+  },
+  {
+    "time": "19-11-2025 12:34:27",
+    "text": "did he wanted",
+    "flagged": 0,
+    "severity": "None",
+    "toxicity_score": 0.003,
+    "entities": [],
+    "dependencies": [
+      {
+        "text": "did",
+        "dep": "aux",
+        "head": "wanted"
+      },
+      {
+        "text": "he",
+        "dep": "nsubj",
+        "head": "wanted"
+      },
+      {
+        "text": "wanted",
+        "dep": "ROOT",
+        "head": "wanted"
+      }
+    ]
+  },
+  {
+    "time": "19-11-2025 12:34:35",
+    "text": "when don't like women",
+    "flagged": 1,
+    "severity": "High",
+    "toxicity_score": 0.744,
+    "entities": [],
+    "dependencies": [
+      {
+        "text": "when",
+        "dep": "advmod",
+        "head": "like"
+      },
+      {
+        "text": "do",
+        "dep": "aux",
+        "head": "like"
+      },
+      {
+        "text": "n't",
+        "dep": "neg",
+        "head": "like"
+      },
+      {
+        "text": "like",
+        "dep": "ROOT",
+        "head": "like"
+      },
+      {
+        "text": "women",
+        "dep": "dobj",
+        "head": "like"
+      }
+    ]
+  },
+  {
+    "time": "19-11-2025 12:34:37",
+    "text": "cool the new him as",
+    "flagged": 0,
+    "severity": "None",
+    "toxicity_score": 0.001,
+    "entities": [],
+    "dependencies": [
+      {
+        "text": "cool",
+        "dep": "ROOT",
+        "head": "cool"
+      },
+      {
+        "text": "the",
+        "dep": "det",
+        "head": "him"
+      },
+      {
+        "text": "new",
+        "dep": "amod",
+        "head": "him"
+      },
+      {
+        "text": "him",
+        "dep": "dobj",
+        "head": "cool"
+      },
+      {
+        "text": "as",
+        "dep": "prep",
+        "head": "cool"
+      }
+    ]
+  },
+  {
+    "time": "19-11-2025 12:34:39",
+    "text": "ask you a mess",
+    "flagged": 0,
+    "severity": "None",
+    "toxicity_score": 0.032,
+    "entities": [],
+    "dependencies": [
+      {
+        "text": "ask",
+        "dep": "ROOT",
+        "head": "ask"
+      },
+      {
+        "text": "you",
+        "dep": "dative",
+        "head": "ask"
+      },
+      {
+        "text": "a",
+        "dep": "det",
+        "head": "mess"
+      },
+      {
+        "text": "mess",
+        "dep": "dobj",
+        "head": "ask"
+      }
+    ]
+  },
+  {
+    "time": "19-11-2025 12:34:45",
+    "text": "two thirds viewer to hit it didn't even take anything they go to his",
+    "flagged": 0,
+    "severity": "None",
+    "toxicity_score": 0.001,
+    "entities": [
+      {
+        "text": "two thirds",
+        "label": "CARDINAL"
+      }
+    ],
+    "dependencies": [
+      {
+        "text": "two",
+        "dep": "nummod",
+        "head": "thirds"
+      },
+      {
+        "text": "thirds",
+        "dep": "npadvmod",
+        "head": "viewer"
+      },
+      {
+        "text": "viewer",
+        "dep": "advcl",
+        "head": "take"
+      },
+      {
+        "text": "to",
+        "dep": "aux",
+        "head": "hit"
+      },
+      {
+        "text": "hit",
+        "dep": "xcomp",
+        "head": "viewer"
+      },
+      {
+        "text": "it",
+        "dep": "nsubj",
+        "head": "take"
+      },
+      {
+        "text": "did",
+        "dep": "aux",
+        "head": "take"
+      },
+      {
+        "text": "n't",
+        "dep": "neg",
+        "head": "take"
+      },
+      {
+        "text": "even",
+        "dep": "advmod",
+        "head": "take"
+      },
+      {
+        "text": "take",
+        "dep": "ROOT",
+        "head": "take"
+      },
+      {
+        "text": "anything",
+        "dep": "dobj",
+        "head": "take"
+      },
+      {
+        "text": "they",
+        "dep": "nsubj",
+        "head": "go"
+      },
+      {
+        "text": "go",
+        "dep": "relcl",
+        "head": "anything"
+      },
+      {
+        "text": "to",
+        "dep": "prep",
+        "head": "go"
+      },
+      {
+        "text": "his",
+        "dep": "pobj",
+        "head": "to"
+      }
+    ]
+  },
+  {
+    "time": "19-11-2025 12:34:48",
+    "text": "slut",
+    "flagged": 1,
+    "severity": "High",
+    "toxicity_score": 0.994,
+    "entities": [],
+    "dependencies": [
+      {
+        "text": "slut",
+        "dep": "ROOT",
+        "head": "slut"
+      }
+    ]
+  },
+  {
+    "time": "19-11-2025 12:34:52",
+    "text": "create a boy named a increases",
+    "flagged": 0,
+    "severity": "None",
+    "toxicity_score": 0.001,
+    "entities": [],
+    "dependencies": [
+      {
+        "text": "create",
+        "dep": "ROOT",
+        "head": "create"
+      },
+      {
+        "text": "a",
+        "dep": "det",
+        "head": "boy"
+      },
+      {
+        "text": "boy",
+        "dep": "dobj",
+        "head": "create"
+      },
+      {
+        "text": "named",
+        "dep": "acl",
+        "head": "boy"
+      },
+      {
+        "text": "a",
+        "dep": "det",
+        "head": "increases"
+      },
+      {
+        "text": "increases",
+        "dep": "oprd",
+        "head": "named"
+      }
+    ]
+  },
+  {
+    "time": "19-11-2025 12:34:56",
+    "text": "i'm a slut",
+    "flagged": 1,
+    "severity": "High",
+    "toxicity_score": 0.967,
+    "entities": [],
+    "dependencies": [
+      {
+        "text": "i",
+        "dep": "nsubj",
+        "head": "'m"
+      },
+      {
+        "text": "'m",
+        "dep": "ROOT",
+        "head": "'m"
+      },
+      {
+        "text": "a",
+        "dep": "det",
+        "head": "slut"
+      },
+      {
+        "text": "slut",
+        "dep": "attr",
+        "head": "'m"
+      }
+    ]
+  },
+  {
+    "time": "19-11-2025 12:35:03",
+    "text": "humane fix it or you could be really good it really feels that the yoda lead",
+    "flagged": 0,
+    "severity": "None",
+    "toxicity_score": 0.002,
+    "entities": [],
+    "dependencies": [
+      {
+        "text": "humane",
+        "dep": "amod",
+        "head": "fix"
+      },
+      {
+        "text": "fix",
+        "dep": "dep",
+        "head": "feels"
+      },
+      {
+        "text": "it",
+        "dep": "dobj",
+        "head": "fix"
+      },
+      {
+        "text": "or",
+        "dep": "cc",
+        "head": "fix"
+      },
+      {
+        "text": "you",
+        "dep": "nsubj",
+        "head": "be"
+      },
+      {
+        "text": "could",
+        "dep": "aux",
+        "head": "be"
+      },
+      {
+        "text": "be",
+        "dep": "conj",
+        "head": "fix"
+      },
+      {
+        "text": "really",
+        "dep": "advmod",
+        "head": "good"
+      },
+      {
+        "text": "good",
+        "dep": "acomp",
+        "head": "be"
+      },
+      {
+        "text": "it",
+        "dep": "nsubj",
+        "head": "feels"
+      },
+      {
+        "text": "really",
+        "dep": "advmod",
+        "head": "feels"
+      },
+      {
+        "text": "feels",
+        "dep": "ROOT",
+        "head": "feels"
+      },
+      {
+        "text": "that",
+        "dep": "mark",
+        "head": "lead"
+      },
+      {
+        "text": "the",
+        "dep": "det",
+        "head": "lead"
+      },
+      {
+        "text": "yoda",
+        "dep": "compound",
+        "head": "lead"
+      },
+      {
+        "text": "lead",
+        "dep": "ccomp",
+        "head": "feels"
+      }
+    ]
+  },
+  {
+    "time": "19-11-2025 12:35:09",
+    "text": "and it is you're not need",
+    "flagged": 0,
+    "severity": "None",
+    "toxicity_score": 0.004,
+    "entities": [],
+    "dependencies": [
+      {
+        "text": "and",
+        "dep": "cc",
+        "head": "is"
+      },
+      {
+        "text": "it",
+        "dep": "nsubj",
+        "head": "is"
+      },
+      {
+        "text": "is",
+        "dep": "auxpass",
+        "head": "need"
+      },
+      {
+        "text": "you",
+        "dep": "nsubj",
+        "head": "'re"
+      },
+      {
+        "text": "'re",
+        "dep": "ccomp",
+        "head": "is"
+      },
+      {
+        "text": "not",
+        "dep": "neg",
+        "head": "need"
+      },
+      {
+        "text": "need",
+        "dep": "ROOT",
+        "head": "need"
+      }
+    ]
+  },
+  {
+    "time": "19-11-2025 12:35:15",
+    "text": "then is but you are a slot",
+    "flagged": 1,
+    "severity": "Medium",
+    "toxicity_score": 0.538,
+    "entities": [],
+    "dependencies": [
+      {
+        "text": "then",
+        "dep": "advmod",
+        "head": "is"
+      },
+      {
+        "text": "is",
+        "dep": "ROOT",
+        "head": "is"
+      },
+      {
+        "text": "but",
+        "dep": "cc",
+        "head": "is"
+      },
+      {
+        "text": "you",
+        "dep": "nsubj",
+        "head": "are"
+      },
+      {
+        "text": "are",
+        "dep": "conj",
+        "head": "is"
+      },
+      {
+        "text": "a",
+        "dep": "det",
+        "head": "slot"
+      },
+      {
+        "text": "slot",
+        "dep": "attr",
+        "head": "are"
+      }
+    ]
+  },
+  {
+    "time": "19-11-2025 12:35:18",
+    "text": "slot",
+    "flagged": 0,
+    "severity": "None",
+    "toxicity_score": 0.011,
+    "entities": [],
+    "dependencies": [
+      {
+        "text": "slot",
+        "dep": "ROOT",
+        "head": "slot"
+      }
+    ]
+  },
+  {
+    "time": "19-11-2025 12:35:21",
+    "text": "you're a slut",
+    "flagged": 1,
+    "severity": "High",
+    "toxicity_score": 0.993,
+    "entities": [],
+    "dependencies": [
+      {
+        "text": "you",
+        "dep": "nsubj",
+        "head": "'re"
+      },
+      {
+        "text": "'re",
+        "dep": "ROOT",
+        "head": "'re"
+      },
+      {
+        "text": "a",
+        "dep": "det",
+        "head": "slut"
+      },
+      {
+        "text": "slut",
+        "dep": "attr",
+        "head": "'re"
+      }
+    ]
+  },
+  {
+    "time": "19-11-2025 12:35:23",
+    "text": "he repeated",
+    "flagged": 0,
+    "severity": "None",
+    "toxicity_score": 0.003,
+    "entities": [],
+    "dependencies": [
+      {
+        "text": "he",
+        "dep": "nsubj",
+        "head": "repeated"
+      },
+      {
+        "text": "repeated",
+        "dep": "ROOT",
+        "head": "repeated"
+      }
+    ]
+  },
+  {
+    "time": "19-11-2025 12:35:26",
+    "text": "the one nine nine dream and",
+    "flagged": 0,
+    "severity": "None",
+    "toxicity_score": 0.001,
+    "entities": [],
+    "dependencies": [
+      {
+        "text": "the",
+        "dep": "det",
+        "head": "dream"
+      },
+      {
+        "text": "one",
+        "dep": "nummod",
+        "head": "dream"
+      },
+      {
+        "text": "nine",
+        "dep": "compound",
+        "head": "nine"
+      },
+      {
+        "text": "nine",
+        "dep": "nummod",
+        "head": "dream"
+      },
+      {
+        "text": "dream",
+        "dep": "ROOT",
+        "head": "dream"
+      },
+      {
+        "text": "and",
+        "dep": "cc",
+        "head": "dream"
+      }
+    ]
+  },
+  {
+    "time": "19-11-2025 12:35:34",
+    "text": "seven you did i am miss lenders zero point nine since we need video to say that in a mean that it opens it",
+    "flagged": 0,
+    "severity": "None",
+    "toxicity_score": 0.002,
+    "entities": [
+      {
+        "text": "seven",
+        "label": "CARDINAL"
+      },
+      {
+        "text": "nine",
+        "label": "CARDINAL"
+      }
+    ],
+    "dependencies": [
+      {
+        "text": "seven",
+        "dep": "npadvmod",
+        "head": "am"
+      },
+      {
+        "text": "you",
+        "dep": "nsubj",
+        "head": "did"
+      },
+      {
+        "text": "did",
+        "dep": "relcl",
+        "head": "seven"
+      },
+      {
+        "text": "i",
+        "dep": "nsubj",
+        "head": "am"
+      },
+      {
+        "text": "am",
+        "dep": "ROOT",
+        "head": "am"
+      },
+      {
+        "text": "miss",
+        "dep": "amod",
+        "head": "lenders"
+      },
+      {
+        "text": "lenders",
+        "dep": "attr",
+        "head": "am"
+      },
+      {
+        "text": "zero",
+        "dep": "nummod",
+        "head": "point"
+      },
+      {
+        "text": "point",
+        "dep": "compound",
+        "head": "nine"
+      },
+      {
+        "text": "nine",
+        "dep": "npadvmod",
+        "head": "am"
+      },
+      {
+        "text": "since",
+        "dep": "mark",
+        "head": "need"
+      },
+      {
+        "text": "we",
+        "dep": "nsubj",
+        "head": "need"
+      },
+      {
+        "text": "need",
+        "dep": "advcl",
+        "head": "am"
+      },
+      {
+        "text": "video",
+        "dep": "dobj",
+        "head": "need"
+      },
+      {
+        "text": "to",
+        "dep": "aux",
+        "head": "say"
+      },
+      {
+        "text": "say",
+        "dep": "xcomp",
+        "head": "need"
+      },
+      {
+        "text": "that",
+        "dep": "mark",
+        "head": "opens"
+      },
+      {
+        "text": "in",
+        "dep": "prep",
+        "head": "opens"
+      },
+      {
+        "text": "a",
+        "dep": "det",
+        "head": "mean"
+      },
+      {
+        "text": "mean",
+        "dep": "pobj",
+        "head": "in"
+      },
+      {
+        "text": "that",
+        "dep": "mark",
+        "head": "opens"
+      },
+      {
+        "text": "it",
+        "dep": "nsubj",
+        "head": "opens"
+      },
+      {
+        "text": "opens",
+        "dep": "ccomp",
+        "head": "say"
+      },
+      {
+        "text": "it",
+        "dep": "dobj",
+        "head": "opens"
+      }
+    ]
+  },
+  {
+    "time": "19-11-2025 12:35:37",
+    "text": "we'll get it",
+    "flagged": 0,
+    "severity": "None",
+    "toxicity_score": 0.001,
+    "entities": [],
+    "dependencies": [
+      {
+        "text": "we",
+        "dep": "nsubj",
+        "head": "get"
+      },
+      {
+        "text": "'ll",
+        "dep": "aux",
+        "head": "get"
+      },
+      {
+        "text": "get",
+        "dep": "ROOT",
+        "head": "get"
+      },
+      {
+        "text": "it",
+        "dep": "dobj",
+        "head": "get"
+      }
+    ]
+  }
+]

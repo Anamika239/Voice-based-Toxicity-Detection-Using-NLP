@@ -1,0 +1,6 @@
+Flask==2.2.2
+Flask-SocketIO==5.5.1
+sounddevice==0.5.3
+vosk==0.3.44
+eventlet==0.40.3
+numpy==2.0.2
